@@ -1,0 +1,1437 @@
+Timestamp,VideoBuffer,QualityLevel,BitrateKbps,CurrentThroughput_Mbps,IsPlaying,IsDownloading,TotalDataDownloaded_MB,IsRefilling,Event
+0.0,0.00,1,600,0.00,false,false,0.0000,true,START_INITIAL_REFILL
+0.0,0.00,1,600,0.00,false,true,0.0000,true,CHUNK_REQUEST @ Q1 (Chunk 0, 8 remain)
+0.3,4.00,1,600,8.00,false,true,0.3750,true,CHUNK_COMPLETE @ Q1. Measured Tput: 8.00 Mbps
+0.3,4.00,1,600,8.00,false,false,0.3750,true,QUALITY_SWITCH from Q1 to Q0 (Tput: 8.00 Mbps)
+0.3,4.00,0,300,8.00,false,true,0.3750,true,CHUNK_REQUEST @ Q0 (Chunk 1, 7 remain)
+0.3,4.00,0,300,8.00,true,true,0.3750,true,PLAYBACK_START
+0.5,7.80,0,300,7.00,true,true,0.6250,true,CHUNK_COMPLETE @ Q0. Measured Tput: 6.00 Mbps
+0.5,7.80,0,300,7.00,true,false,0.6250,true,QUALITY_SWITCH from Q0 to Q4 (Tput: 7.00 Mbps)
+0.5,7.80,4,5000,7.00,true,true,0.6250,true,CHUNK_REQUEST @ Q4 (Chunk 2, 6 remain)
+2.5,9.80,4,5000,8.00,true,true,3.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+2.5,9.80,4,5000,8.00,true,true,3.1250,true,CHUNK_REQUEST @ Q4 (Chunk 3, 5 remain)
+4.5,11.80,4,5000,8.67,true,true,5.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+4.5,11.80,4,5000,8.67,true,true,5.6250,true,CHUNK_REQUEST @ Q4 (Chunk 4, 4 remain)
+6.5,13.80,4,5000,10.00,true,true,8.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+6.5,13.80,4,5000,10.00,true,true,8.1250,true,CHUNK_REQUEST @ Q4 (Chunk 5, 3 remain)
+8.5,15.80,4,5000,10.00,true,true,10.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+8.5,15.80,4,5000,10.00,true,true,10.6250,true,CHUNK_REQUEST @ Q4 (Chunk 6, 2 remain)
+10.5,17.80,4,5000,10.00,true,true,13.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+10.5,17.80,4,5000,10.00,true,true,13.1250,true,CHUNK_REQUEST @ Q4 (Chunk 7, 1 remain)
+12.5,19.80,4,5000,10.00,true,true,15.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+12.5,19.80,4,5000,10.00,true,false,15.6250,false,REFILL_COMPLETE (IDLE)
+12.6,19.80,4,5000,10.00,true,false,15.6250,false,STATE
+12.7,19.70,4,5000,10.00,true,false,15.6250,false,STATE
+12.8,19.60,4,5000,10.00,true,false,15.6250,false,STATE
+12.9,19.50,4,5000,10.00,true,false,15.6250,false,STATE
+13.0,19.40,4,5000,10.00,true,false,15.6250,false,STATE
+13.1,19.30,4,5000,10.00,true,false,15.6250,false,STATE
+13.2,19.20,4,5000,10.00,true,false,15.6250,false,STATE
+13.3,19.10,4,5000,10.00,true,false,15.6250,false,STATE
+13.4,19.00,4,5000,10.00,true,false,15.6250,false,STATE
+13.5,18.90,4,5000,10.00,true,false,15.6250,false,STATE
+13.6,18.80,4,5000,10.00,true,false,15.6250,false,STATE
+13.7,18.70,4,5000,10.00,true,false,15.6250,false,STATE
+13.8,18.60,4,5000,10.00,true,false,15.6250,false,STATE
+13.9,18.50,4,5000,10.00,true,false,15.6250,false,STATE
+14.0,18.40,4,5000,10.00,true,false,15.6250,false,STATE
+14.1,18.30,4,5000,10.00,true,false,15.6250,false,STATE
+14.2,18.20,4,5000,10.00,true,false,15.6250,false,STATE
+14.3,18.10,4,5000,10.00,true,false,15.6250,false,STATE
+14.4,18.00,4,5000,10.00,true,false,15.6250,false,STATE
+14.5,17.90,4,5000,10.00,true,false,15.6250,false,STATE
+14.6,17.80,4,5000,10.00,true,false,15.6250,false,STATE
+14.7,17.70,4,5000,10.00,true,false,15.6250,false,STATE
+14.8,17.60,4,5000,10.00,true,false,15.6250,false,STATE
+14.9,17.50,4,5000,10.00,true,false,15.6250,false,STATE
+15.0,17.40,4,5000,10.00,true,false,15.6250,false,STATE
+15.1,17.30,4,5000,10.00,true,false,15.6250,false,STATE
+15.2,17.20,4,5000,10.00,true,false,15.6250,false,STATE
+15.3,17.10,4,5000,10.00,true,false,15.6250,false,STATE
+15.4,17.00,4,5000,10.00,true,false,15.6250,false,STATE
+15.5,16.90,4,5000,10.00,true,false,15.6250,false,STATE
+15.6,16.80,4,5000,10.00,true,false,15.6250,false,STATE
+15.7,16.70,4,5000,10.00,true,false,15.6250,false,STATE
+15.8,16.60,4,5000,10.00,true,false,15.6250,false,STATE
+15.9,16.50,4,5000,10.00,true,false,15.6250,false,STATE
+16.0,16.40,4,5000,10.00,true,false,15.6250,false,STATE
+16.1,16.30,4,5000,10.00,true,false,15.6250,false,STATE
+16.2,16.20,4,5000,10.00,true,false,15.6250,false,STATE
+16.3,16.10,4,5000,10.00,true,false,15.6250,false,STATE
+16.4,16.00,4,5000,10.00,true,false,15.6250,false,STATE
+16.5,15.90,4,5000,10.00,true,false,15.6250,false,STATE
+16.6,15.80,4,5000,10.00,true,false,15.6250,false,STATE
+16.7,15.70,4,5000,10.00,true,false,15.6250,false,STATE
+16.8,15.60,4,5000,10.00,true,false,15.6250,false,STATE
+16.9,15.50,4,5000,10.00,true,false,15.6250,false,STATE
+17.0,15.40,4,5000,10.00,true,false,15.6250,false,STATE
+17.1,15.30,4,5000,10.00,true,false,15.6250,false,STATE
+17.2,15.20,4,5000,10.00,true,false,15.6250,false,STATE
+17.3,15.10,4,5000,10.00,true,false,15.6250,false,STATE
+17.4,15.00,4,5000,10.00,true,false,15.6250,false,STATE
+17.5,14.90,4,5000,10.00,true,false,15.6250,false,STATE
+17.6,14.80,4,5000,10.00,true,false,15.6250,false,STATE
+17.7,14.70,4,5000,10.00,true,false,15.6250,false,STATE
+17.8,14.60,4,5000,10.00,true,false,15.6250,false,STATE
+17.9,14.50,4,5000,10.00,true,false,15.6250,false,STATE
+18.0,14.40,4,5000,10.00,true,false,15.6250,false,STATE
+18.1,14.30,4,5000,10.00,true,false,15.6250,false,STATE
+18.2,14.20,4,5000,10.00,true,false,15.6250,false,STATE
+18.3,14.10,4,5000,10.00,true,false,15.6250,false,STATE
+18.4,14.00,4,5000,10.00,true,false,15.6250,false,STATE
+18.5,13.90,4,5000,10.00,true,false,15.6250,false,STATE
+18.6,13.80,4,5000,10.00,true,false,15.6250,false,STATE
+18.7,13.70,4,5000,10.00,true,false,15.6250,false,STATE
+18.8,13.60,4,5000,10.00,true,false,15.6250,false,STATE
+18.9,13.50,4,5000,10.00,true,false,15.6250,false,STATE
+19.0,13.40,4,5000,10.00,true,false,15.6250,false,STATE
+19.1,13.30,4,5000,10.00,true,false,15.6250,false,STATE
+19.2,13.20,4,5000,10.00,true,false,15.6250,false,STATE
+19.3,13.10,4,5000,10.00,true,false,15.6250,false,STATE
+19.4,13.00,4,5000,10.00,true,false,15.6250,false,STATE
+19.5,12.90,4,5000,10.00,true,false,15.6250,false,STATE
+19.6,12.80,4,5000,10.00,true,false,15.6250,false,STATE
+19.7,12.70,4,5000,10.00,true,false,15.6250,false,STATE
+19.8,12.60,4,5000,10.00,true,false,15.6250,false,STATE
+19.9,12.50,4,5000,10.00,true,false,15.6250,false,STATE
+20.0,12.40,4,5000,10.00,true,false,15.6250,false,STATE
+20.1,12.30,4,5000,10.00,true,false,15.6250,false,STATE
+20.2,12.20,4,5000,10.00,true,false,15.6250,false,STATE
+20.3,12.10,4,5000,10.00,true,false,15.6250,false,STATE
+20.4,12.00,4,5000,10.00,true,false,15.6250,false,STATE
+20.5,11.90,4,5000,10.00,true,false,15.6250,false,STATE
+20.6,11.80,4,5000,10.00,true,false,15.6250,false,STATE
+20.7,11.70,4,5000,10.00,true,false,15.6250,false,STATE
+20.8,11.60,4,5000,10.00,true,false,15.6250,false,STATE
+20.9,11.50,4,5000,10.00,true,false,15.6250,false,STATE
+21.0,11.40,4,5000,10.00,true,false,15.6250,false,STATE
+21.1,11.30,4,5000,10.00,true,false,15.6250,false,STATE
+21.2,11.20,4,5000,10.00,true,false,15.6250,false,STATE
+21.3,11.10,4,5000,10.00,true,false,15.6250,false,STATE
+21.4,11.00,4,5000,10.00,true,false,15.6250,false,STATE
+21.5,10.90,4,5000,10.00,true,false,15.6250,false,STATE
+21.6,10.80,4,5000,10.00,true,false,15.6250,false,STATE
+21.7,10.70,4,5000,10.00,true,false,15.6250,false,STATE
+21.8,10.60,4,5000,10.00,true,false,15.6250,false,STATE
+21.9,10.50,4,5000,10.00,true,false,15.6250,false,STATE
+22.0,10.40,4,5000,10.00,true,false,15.6250,false,STATE
+22.1,10.30,4,5000,10.00,true,false,15.6250,false,STATE
+22.2,10.20,4,5000,10.00,true,false,15.6250,false,STATE
+22.3,10.10,4,5000,10.00,true,false,15.6250,false,STATE
+22.3,10.00,4,5000,10.00,true,false,15.6250,true,REFILL_TRIGGERED (Need 6 chunks)
+22.3,10.00,4,5000,10.00,true,true,15.6250,true,CHUNK_REQUEST @ Q4 (Chunk 8, 6 remain)
+24.3,12.00,4,5000,10.00,true,true,18.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+24.3,12.00,4,5000,10.00,true,true,18.1250,true,CHUNK_REQUEST @ Q4 (Chunk 9, 5 remain)
+26.3,14.00,4,5000,10.00,true,true,20.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+26.3,14.00,4,5000,10.00,true,true,20.6250,true,CHUNK_REQUEST @ Q4 (Chunk 10, 4 remain)
+28.3,16.00,4,5000,10.00,true,true,23.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+28.3,16.00,4,5000,10.00,true,true,23.1250,true,CHUNK_REQUEST @ Q4 (Chunk 11, 3 remain)
+30.3,18.00,4,5000,10.00,true,true,25.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+30.3,18.00,4,5000,10.00,true,true,25.6250,true,CHUNK_REQUEST @ Q4 (Chunk 12, 2 remain)
+32.3,20.00,4,5000,10.00,true,true,28.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+32.3,20.00,4,5000,10.00,true,true,28.1250,true,CHUNK_REQUEST @ Q4 (Chunk 13, 1 remain)
+34.3,22.00,4,5000,10.00,true,true,30.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+34.3,22.00,4,5000,10.00,true,false,30.6250,false,REFILL_COMPLETE (IDLE)
+34.4,22.00,4,5000,10.00,true,false,30.6250,false,STATE
+34.5,21.90,4,5000,10.00,true,false,30.6250,false,STATE
+34.6,21.80,4,5000,10.00,true,false,30.6250,false,STATE
+34.7,21.70,4,5000,10.00,true,false,30.6250,false,STATE
+34.8,21.60,4,5000,10.00,true,false,30.6250,false,STATE
+34.9,21.50,4,5000,10.00,true,false,30.6250,false,STATE
+35.0,21.40,4,5000,10.00,true,false,30.6250,false,STATE
+35.1,21.30,4,5000,10.00,true,false,30.6250,false,STATE
+35.2,21.20,4,5000,10.00,true,false,30.6250,false,STATE
+35.3,21.10,4,5000,10.00,true,false,30.6250,false,STATE
+35.4,21.00,4,5000,10.00,true,false,30.6250,false,STATE
+35.5,20.90,4,5000,10.00,true,false,30.6250,false,STATE
+35.6,20.80,4,5000,10.00,true,false,30.6250,false,STATE
+35.7,20.70,4,5000,10.00,true,false,30.6250,false,STATE
+35.8,20.60,4,5000,10.00,true,false,30.6250,false,STATE
+35.9,20.50,4,5000,10.00,true,false,30.6250,false,STATE
+36.0,20.40,4,5000,10.00,true,false,30.6250,false,STATE
+36.1,20.30,4,5000,10.00,true,false,30.6250,false,STATE
+36.2,20.20,4,5000,10.00,true,false,30.6250,false,STATE
+36.3,20.10,4,5000,10.00,true,false,30.6250,false,STATE
+36.4,20.00,4,5000,10.00,true,false,30.6250,false,STATE
+36.5,19.90,4,5000,10.00,true,false,30.6250,false,STATE
+36.6,19.80,4,5000,10.00,true,false,30.6250,false,STATE
+36.7,19.70,4,5000,10.00,true,false,30.6250,false,STATE
+36.8,19.60,4,5000,10.00,true,false,30.6250,false,STATE
+36.9,19.50,4,5000,10.00,true,false,30.6250,false,STATE
+37.0,19.40,4,5000,10.00,true,false,30.6250,false,STATE
+37.1,19.30,4,5000,10.00,true,false,30.6250,false,STATE
+37.2,19.20,4,5000,10.00,true,false,30.6250,false,STATE
+37.3,19.10,4,5000,10.00,true,false,30.6250,false,STATE
+37.4,19.00,4,5000,10.00,true,false,30.6250,false,STATE
+37.5,18.90,4,5000,10.00,true,false,30.6250,false,STATE
+37.6,18.80,4,5000,10.00,true,false,30.6250,false,STATE
+37.7,18.70,4,5000,10.00,true,false,30.6250,false,STATE
+37.8,18.60,4,5000,10.00,true,false,30.6250,false,STATE
+37.9,18.50,4,5000,10.00,true,false,30.6250,false,STATE
+38.0,18.40,4,5000,10.00,true,false,30.6250,false,STATE
+38.1,18.30,4,5000,10.00,true,false,30.6250,false,STATE
+38.2,18.20,4,5000,10.00,true,false,30.6250,false,STATE
+38.3,18.10,4,5000,10.00,true,false,30.6250,false,STATE
+38.4,18.00,4,5000,10.00,true,false,30.6250,false,STATE
+38.5,17.90,4,5000,10.00,true,false,30.6250,false,STATE
+38.6,17.80,4,5000,10.00,true,false,30.6250,false,STATE
+38.7,17.70,4,5000,10.00,true,false,30.6250,false,STATE
+38.8,17.60,4,5000,10.00,true,false,30.6250,false,STATE
+38.9,17.50,4,5000,10.00,true,false,30.6250,false,STATE
+39.0,17.40,4,5000,10.00,true,false,30.6250,false,STATE
+39.1,17.30,4,5000,10.00,true,false,30.6250,false,STATE
+39.2,17.20,4,5000,10.00,true,false,30.6250,false,STATE
+39.3,17.10,4,5000,10.00,true,false,30.6250,false,STATE
+39.4,17.00,4,5000,10.00,true,false,30.6250,false,STATE
+39.5,16.90,4,5000,10.00,true,false,30.6250,false,STATE
+39.6,16.80,4,5000,10.00,true,false,30.6250,false,STATE
+39.7,16.70,4,5000,10.00,true,false,30.6250,false,STATE
+39.8,16.60,4,5000,10.00,true,false,30.6250,false,STATE
+39.9,16.50,4,5000,10.00,true,false,30.6250,false,STATE
+40.0,16.40,4,5000,10.00,true,false,30.6250,false,STATE
+40.1,16.30,4,5000,10.00,true,false,30.6250,false,STATE
+40.2,16.20,4,5000,10.00,true,false,30.6250,false,STATE
+40.3,16.10,4,5000,10.00,true,false,30.6250,false,STATE
+40.4,16.00,4,5000,10.00,true,false,30.6250,false,STATE
+40.5,15.90,4,5000,10.00,true,false,30.6250,false,STATE
+40.6,15.80,4,5000,10.00,true,false,30.6250,false,STATE
+40.7,15.70,4,5000,10.00,true,false,30.6250,false,STATE
+40.8,15.60,4,5000,10.00,true,false,30.6250,false,STATE
+40.9,15.50,4,5000,10.00,true,false,30.6250,false,STATE
+41.0,15.40,4,5000,10.00,true,false,30.6250,false,STATE
+41.1,15.30,4,5000,10.00,true,false,30.6250,false,STATE
+41.2,15.20,4,5000,10.00,true,false,30.6250,false,STATE
+41.3,15.10,4,5000,10.00,true,false,30.6250,false,STATE
+41.4,15.00,4,5000,10.00,true,false,30.6250,false,STATE
+41.5,14.90,4,5000,10.00,true,false,30.6250,false,STATE
+41.6,14.80,4,5000,10.00,true,false,30.6250,false,STATE
+41.7,14.70,4,5000,10.00,true,false,30.6250,false,STATE
+41.8,14.60,4,5000,10.00,true,false,30.6250,false,STATE
+41.9,14.50,4,5000,10.00,true,false,30.6250,false,STATE
+42.0,14.40,4,5000,10.00,true,false,30.6250,false,STATE
+42.1,14.30,4,5000,10.00,true,false,30.6250,false,STATE
+42.2,14.20,4,5000,10.00,true,false,30.6250,false,STATE
+42.3,14.10,4,5000,10.00,true,false,30.6250,false,STATE
+42.4,14.00,4,5000,10.00,true,false,30.6250,false,STATE
+42.5,13.90,4,5000,10.00,true,false,30.6250,false,STATE
+42.6,13.80,4,5000,10.00,true,false,30.6250,false,STATE
+42.7,13.70,4,5000,10.00,true,false,30.6250,false,STATE
+42.8,13.60,4,5000,10.00,true,false,30.6250,false,STATE
+42.9,13.50,4,5000,10.00,true,false,30.6250,false,STATE
+43.0,13.40,4,5000,10.00,true,false,30.6250,false,STATE
+43.1,13.30,4,5000,10.00,true,false,30.6250,false,STATE
+43.2,13.20,4,5000,10.00,true,false,30.6250,false,STATE
+43.3,13.10,4,5000,10.00,true,false,30.6250,false,STATE
+43.4,13.00,4,5000,10.00,true,false,30.6250,false,STATE
+43.5,12.90,4,5000,10.00,true,false,30.6250,false,STATE
+43.6,12.80,4,5000,10.00,true,false,30.6250,false,STATE
+43.7,12.70,4,5000,10.00,true,false,30.6250,false,STATE
+43.8,12.60,4,5000,10.00,true,false,30.6250,false,STATE
+43.9,12.50,4,5000,10.00,true,false,30.6250,false,STATE
+44.0,12.40,4,5000,10.00,true,false,30.6250,false,STATE
+44.1,12.30,4,5000,10.00,true,false,30.6250,false,STATE
+44.2,12.20,4,5000,10.00,true,false,30.6250,false,STATE
+44.3,12.10,4,5000,10.00,true,false,30.6250,false,STATE
+44.4,12.00,4,5000,10.00,true,false,30.6250,false,STATE
+44.5,11.90,4,5000,10.00,true,false,30.6250,false,STATE
+44.6,11.80,4,5000,10.00,true,false,30.6250,false,STATE
+44.7,11.70,4,5000,10.00,true,false,30.6250,false,STATE
+44.8,11.60,4,5000,10.00,true,false,30.6250,false,STATE
+44.9,11.50,4,5000,10.00,true,false,30.6250,false,STATE
+45.0,11.40,4,5000,10.00,true,false,30.6250,false,STATE
+45.1,11.30,4,5000,10.00,true,false,30.6250,false,STATE
+45.2,11.20,4,5000,10.00,true,false,30.6250,false,STATE
+45.3,11.10,4,5000,10.00,true,false,30.6250,false,STATE
+45.4,11.00,4,5000,10.00,true,false,30.6250,false,STATE
+45.5,10.90,4,5000,10.00,true,false,30.6250,false,STATE
+45.6,10.80,4,5000,10.00,true,false,30.6250,false,STATE
+45.7,10.70,4,5000,10.00,true,false,30.6250,false,STATE
+45.8,10.60,4,5000,10.00,true,false,30.6250,false,STATE
+45.9,10.50,4,5000,10.00,true,false,30.6250,false,STATE
+46.0,10.40,4,5000,10.00,true,false,30.6250,false,STATE
+46.1,10.30,4,5000,10.00,true,false,30.6250,false,STATE
+46.2,10.20,4,5000,10.00,true,false,30.6250,false,STATE
+46.3,10.10,4,5000,10.00,true,false,30.6250,false,STATE
+46.3,10.00,4,5000,10.00,true,false,30.6250,true,REFILL_TRIGGERED (Need 6 chunks)
+46.3,10.00,4,5000,10.00,true,true,30.6250,true,CHUNK_REQUEST @ Q4 (Chunk 14, 6 remain)
+48.3,12.00,4,5000,10.00,true,true,33.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+48.3,12.00,4,5000,10.00,true,true,33.1250,true,CHUNK_REQUEST @ Q4 (Chunk 15, 5 remain)
+50.3,14.00,4,5000,10.00,true,true,35.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+50.3,14.00,4,5000,10.00,true,true,35.6250,true,CHUNK_REQUEST @ Q4 (Chunk 16, 4 remain)
+52.3,16.00,4,5000,10.00,true,true,38.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+52.3,16.00,4,5000,10.00,true,true,38.1250,true,CHUNK_REQUEST @ Q4 (Chunk 17, 3 remain)
+54.3,18.00,4,5000,10.00,true,true,40.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+54.3,18.00,4,5000,10.00,true,true,40.6250,true,CHUNK_REQUEST @ Q4 (Chunk 18, 2 remain)
+56.3,20.00,4,5000,10.00,true,true,43.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+56.3,20.00,4,5000,10.00,true,true,43.1250,true,CHUNK_REQUEST @ Q4 (Chunk 19, 1 remain)
+58.3,22.00,4,5000,10.00,true,true,45.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+58.3,22.00,4,5000,10.00,true,false,45.6250,false,REFILL_COMPLETE (IDLE)
+58.4,22.00,4,5000,10.00,true,false,45.6250,false,STATE
+58.5,21.90,4,5000,10.00,true,false,45.6250,false,STATE
+58.6,21.80,4,5000,10.00,true,false,45.6250,false,STATE
+58.7,21.70,4,5000,10.00,true,false,45.6250,false,STATE
+58.8,21.60,4,5000,10.00,true,false,45.6250,false,STATE
+58.9,21.50,4,5000,10.00,true,false,45.6250,false,STATE
+59.0,21.40,4,5000,10.00,true,false,45.6250,false,STATE
+59.1,21.30,4,5000,10.00,true,false,45.6250,false,STATE
+59.2,21.20,4,5000,10.00,true,false,45.6250,false,STATE
+59.3,21.10,4,5000,10.00,true,false,45.6250,false,STATE
+59.4,21.00,4,5000,10.00,true,false,45.6250,false,STATE
+59.5,20.90,4,5000,10.00,true,false,45.6250,false,STATE
+59.6,20.80,4,5000,10.00,true,false,45.6250,false,STATE
+59.7,20.70,4,5000,10.00,true,false,45.6250,false,STATE
+59.8,20.60,4,5000,10.00,true,false,45.6250,false,STATE
+59.9,20.50,4,5000,10.00,true,false,45.6250,false,STATE
+60.0,20.40,4,5000,10.00,true,false,45.6250,false,STATE
+60.1,20.30,4,5000,10.00,true,false,45.6250,false,STATE
+60.2,20.20,4,5000,10.00,true,false,45.6250,false,STATE
+60.3,20.10,4,5000,10.00,true,false,45.6250,false,STATE
+60.4,20.00,4,5000,10.00,true,false,45.6250,false,STATE
+60.5,19.90,4,5000,10.00,true,false,45.6250,false,STATE
+60.6,19.80,4,5000,10.00,true,false,45.6250,false,STATE
+60.7,19.70,4,5000,10.00,true,false,45.6250,false,STATE
+60.8,19.60,4,5000,10.00,true,false,45.6250,false,STATE
+60.9,19.50,4,5000,10.00,true,false,45.6250,false,STATE
+61.0,19.40,4,5000,10.00,true,false,45.6250,false,STATE
+61.1,19.30,4,5000,10.00,true,false,45.6250,false,STATE
+61.2,19.20,4,5000,10.00,true,false,45.6250,false,STATE
+61.3,19.10,4,5000,10.00,true,false,45.6250,false,STATE
+61.4,19.00,4,5000,10.00,true,false,45.6250,false,STATE
+61.5,18.90,4,5000,10.00,true,false,45.6250,false,STATE
+61.6,18.80,4,5000,10.00,true,false,45.6250,false,STATE
+61.7,18.70,4,5000,10.00,true,false,45.6250,false,STATE
+61.8,18.60,4,5000,10.00,true,false,45.6250,false,STATE
+61.9,18.50,4,5000,10.00,true,false,45.6250,false,STATE
+62.0,18.40,4,5000,10.00,true,false,45.6250,false,STATE
+62.1,18.30,4,5000,10.00,true,false,45.6250,false,STATE
+62.2,18.20,4,5000,10.00,true,false,45.6250,false,STATE
+62.3,18.10,4,5000,10.00,true,false,45.6250,false,STATE
+62.4,18.00,4,5000,10.00,true,false,45.6250,false,STATE
+62.5,17.90,4,5000,10.00,true,false,45.6250,false,STATE
+62.6,17.80,4,5000,10.00,true,false,45.6250,false,STATE
+62.7,17.70,4,5000,10.00,true,false,45.6250,false,STATE
+62.8,17.60,4,5000,10.00,true,false,45.6250,false,STATE
+62.9,17.50,4,5000,10.00,true,false,45.6250,false,STATE
+63.0,17.40,4,5000,10.00,true,false,45.6250,false,STATE
+63.1,17.30,4,5000,10.00,true,false,45.6250,false,STATE
+63.2,17.20,4,5000,10.00,true,false,45.6250,false,STATE
+63.3,17.10,4,5000,10.00,true,false,45.6250,false,STATE
+63.4,17.00,4,5000,10.00,true,false,45.6250,false,STATE
+63.5,16.90,4,5000,10.00,true,false,45.6250,false,STATE
+63.6,16.80,4,5000,10.00,true,false,45.6250,false,STATE
+63.7,16.70,4,5000,10.00,true,false,45.6250,false,STATE
+63.8,16.60,4,5000,10.00,true,false,45.6250,false,STATE
+63.9,16.50,4,5000,10.00,true,false,45.6250,false,STATE
+64.0,16.40,4,5000,10.00,true,false,45.6250,false,STATE
+64.1,16.30,4,5000,10.00,true,false,45.6250,false,STATE
+64.2,16.20,4,5000,10.00,true,false,45.6250,false,STATE
+64.3,16.10,4,5000,10.00,true,false,45.6250,false,STATE
+64.4,16.00,4,5000,10.00,true,false,45.6250,false,STATE
+64.5,15.90,4,5000,10.00,true,false,45.6250,false,STATE
+64.6,15.80,4,5000,10.00,true,false,45.6250,false,STATE
+64.7,15.70,4,5000,10.00,true,false,45.6250,false,STATE
+64.8,15.60,4,5000,10.00,true,false,45.6250,false,STATE
+64.9,15.50,4,5000,10.00,true,false,45.6250,false,STATE
+65.0,15.40,4,5000,10.00,true,false,45.6250,false,STATE
+65.1,15.30,4,5000,10.00,true,false,45.6250,false,STATE
+65.2,15.20,4,5000,10.00,true,false,45.6250,false,STATE
+65.3,15.10,4,5000,10.00,true,false,45.6250,false,STATE
+65.4,15.00,4,5000,10.00,true,false,45.6250,false,STATE
+65.5,14.90,4,5000,10.00,true,false,45.6250,false,STATE
+65.6,14.80,4,5000,10.00,true,false,45.6250,false,STATE
+65.7,14.70,4,5000,10.00,true,false,45.6250,false,STATE
+65.8,14.60,4,5000,10.00,true,false,45.6250,false,STATE
+65.9,14.50,4,5000,10.00,true,false,45.6250,false,STATE
+66.0,14.40,4,5000,10.00,true,false,45.6250,false,STATE
+66.1,14.30,4,5000,10.00,true,false,45.6250,false,STATE
+66.2,14.20,4,5000,10.00,true,false,45.6250,false,STATE
+66.3,14.10,4,5000,10.00,true,false,45.6250,false,STATE
+66.4,14.00,4,5000,10.00,true,false,45.6250,false,STATE
+66.5,13.90,4,5000,10.00,true,false,45.6250,false,STATE
+66.6,13.80,4,5000,10.00,true,false,45.6250,false,STATE
+66.7,13.70,4,5000,10.00,true,false,45.6250,false,STATE
+66.8,13.60,4,5000,10.00,true,false,45.6250,false,STATE
+66.9,13.50,4,5000,10.00,true,false,45.6250,false,STATE
+67.0,13.40,4,5000,10.00,true,false,45.6250,false,STATE
+67.1,13.30,4,5000,10.00,true,false,45.6250,false,STATE
+67.2,13.20,4,5000,10.00,true,false,45.6250,false,STATE
+67.3,13.10,4,5000,10.00,true,false,45.6250,false,STATE
+67.4,13.00,4,5000,10.00,true,false,45.6250,false,STATE
+67.5,12.90,4,5000,10.00,true,false,45.6250,false,STATE
+67.6,12.80,4,5000,10.00,true,false,45.6250,false,STATE
+67.7,12.70,4,5000,10.00,true,false,45.6250,false,STATE
+67.8,12.60,4,5000,10.00,true,false,45.6250,false,STATE
+67.9,12.50,4,5000,10.00,true,false,45.6250,false,STATE
+68.0,12.40,4,5000,10.00,true,false,45.6250,false,STATE
+68.1,12.30,4,5000,10.00,true,false,45.6250,false,STATE
+68.2,12.20,4,5000,10.00,true,false,45.6250,false,STATE
+68.3,12.10,4,5000,10.00,true,false,45.6250,false,STATE
+68.4,12.00,4,5000,10.00,true,false,45.6250,false,STATE
+68.5,11.90,4,5000,10.00,true,false,45.6250,false,STATE
+68.6,11.80,4,5000,10.00,true,false,45.6250,false,STATE
+68.7,11.70,4,5000,10.00,true,false,45.6250,false,STATE
+68.8,11.60,4,5000,10.00,true,false,45.6250,false,STATE
+68.9,11.50,4,5000,10.00,true,false,45.6250,false,STATE
+69.0,11.40,4,5000,10.00,true,false,45.6250,false,STATE
+69.1,11.30,4,5000,10.00,true,false,45.6250,false,STATE
+69.2,11.20,4,5000,10.00,true,false,45.6250,false,STATE
+69.3,11.10,4,5000,10.00,true,false,45.6250,false,STATE
+69.4,11.00,4,5000,10.00,true,false,45.6250,false,STATE
+69.5,10.90,4,5000,10.00,true,false,45.6250,false,STATE
+69.6,10.80,4,5000,10.00,true,false,45.6250,false,STATE
+69.7,10.70,4,5000,10.00,true,false,45.6250,false,STATE
+69.8,10.60,4,5000,10.00,true,false,45.6250,false,STATE
+69.9,10.50,4,5000,10.00,true,false,45.6250,false,STATE
+70.0,10.40,4,5000,10.00,true,false,45.6250,false,STATE
+70.1,10.30,4,5000,10.00,true,false,45.6250,false,STATE
+70.2,10.20,4,5000,10.00,true,false,45.6250,false,STATE
+70.3,10.10,4,5000,10.00,true,false,45.6250,false,STATE
+70.3,10.00,4,5000,10.00,true,false,45.6250,true,REFILL_TRIGGERED (Need 6 chunks)
+70.3,10.00,4,5000,10.00,true,true,45.6250,true,CHUNK_REQUEST @ Q4 (Chunk 20, 6 remain)
+72.3,12.00,4,5000,10.00,true,true,48.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+72.3,12.00,4,5000,10.00,true,true,48.1250,true,CHUNK_REQUEST @ Q4 (Chunk 21, 5 remain)
+74.3,14.00,4,5000,10.00,true,true,50.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+74.3,14.00,4,5000,10.00,true,true,50.6250,true,CHUNK_REQUEST @ Q4 (Chunk 22, 4 remain)
+76.3,16.00,4,5000,10.00,true,true,53.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+76.3,16.00,4,5000,10.00,true,true,53.1250,true,CHUNK_REQUEST @ Q4 (Chunk 23, 3 remain)
+78.3,18.00,4,5000,10.00,true,true,55.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+78.3,18.00,4,5000,10.00,true,true,55.6250,true,CHUNK_REQUEST @ Q4 (Chunk 24, 2 remain)
+80.3,20.00,4,5000,10.00,true,true,58.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+80.3,20.00,4,5000,10.00,true,true,58.1250,true,CHUNK_REQUEST @ Q4 (Chunk 25, 1 remain)
+82.3,22.00,4,5000,10.00,true,true,60.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+82.3,22.00,4,5000,10.00,true,false,60.6250,false,REFILL_COMPLETE (IDLE)
+82.4,22.00,4,5000,10.00,true,false,60.6250,false,STATE
+82.5,21.90,4,5000,10.00,true,false,60.6250,false,STATE
+82.6,21.80,4,5000,10.00,true,false,60.6250,false,STATE
+82.7,21.70,4,5000,10.00,true,false,60.6250,false,STATE
+82.8,21.60,4,5000,10.00,true,false,60.6250,false,STATE
+82.9,21.50,4,5000,10.00,true,false,60.6250,false,STATE
+83.0,21.40,4,5000,10.00,true,false,60.6250,false,STATE
+83.1,21.30,4,5000,10.00,true,false,60.6250,false,STATE
+83.2,21.20,4,5000,10.00,true,false,60.6250,false,STATE
+83.3,21.10,4,5000,10.00,true,false,60.6250,false,STATE
+83.4,21.00,4,5000,10.00,true,false,60.6250,false,STATE
+83.5,20.90,4,5000,10.00,true,false,60.6250,false,STATE
+83.6,20.80,4,5000,10.00,true,false,60.6250,false,STATE
+83.7,20.70,4,5000,10.00,true,false,60.6250,false,STATE
+83.8,20.60,4,5000,10.00,true,false,60.6250,false,STATE
+83.9,20.50,4,5000,10.00,true,false,60.6250,false,STATE
+84.0,20.40,4,5000,10.00,true,false,60.6250,false,STATE
+84.1,20.30,4,5000,10.00,true,false,60.6250,false,STATE
+84.2,20.20,4,5000,10.00,true,false,60.6250,false,STATE
+84.3,20.10,4,5000,10.00,true,false,60.6250,false,STATE
+84.4,20.00,4,5000,10.00,true,false,60.6250,false,STATE
+84.5,19.90,4,5000,10.00,true,false,60.6250,false,STATE
+84.6,19.80,4,5000,10.00,true,false,60.6250,false,STATE
+84.7,19.70,4,5000,10.00,true,false,60.6250,false,STATE
+84.8,19.60,4,5000,10.00,true,false,60.6250,false,STATE
+84.9,19.50,4,5000,10.00,true,false,60.6250,false,STATE
+85.0,19.40,4,5000,10.00,true,false,60.6250,false,STATE
+85.1,19.30,4,5000,10.00,true,false,60.6250,false,STATE
+85.2,19.20,4,5000,10.00,true,false,60.6250,false,STATE
+85.3,19.10,4,5000,10.00,true,false,60.6250,false,STATE
+85.4,19.00,4,5000,10.00,true,false,60.6250,false,STATE
+85.5,18.90,4,5000,10.00,true,false,60.6250,false,STATE
+85.6,18.80,4,5000,10.00,true,false,60.6250,false,STATE
+85.7,18.70,4,5000,10.00,true,false,60.6250,false,STATE
+85.8,18.60,4,5000,10.00,true,false,60.6250,false,STATE
+85.9,18.50,4,5000,10.00,true,false,60.6250,false,STATE
+86.0,18.40,4,5000,10.00,true,false,60.6250,false,STATE
+86.1,18.30,4,5000,10.00,true,false,60.6250,false,STATE
+86.2,18.20,4,5000,10.00,true,false,60.6250,false,STATE
+86.3,18.10,4,5000,10.00,true,false,60.6250,false,STATE
+86.4,18.00,4,5000,10.00,true,false,60.6250,false,STATE
+86.5,17.90,4,5000,10.00,true,false,60.6250,false,STATE
+86.6,17.80,4,5000,10.00,true,false,60.6250,false,STATE
+86.7,17.70,4,5000,10.00,true,false,60.6250,false,STATE
+86.8,17.60,4,5000,10.00,true,false,60.6250,false,STATE
+86.9,17.50,4,5000,10.00,true,false,60.6250,false,STATE
+87.0,17.40,4,5000,10.00,true,false,60.6250,false,STATE
+87.1,17.30,4,5000,10.00,true,false,60.6250,false,STATE
+87.2,17.20,4,5000,10.00,true,false,60.6250,false,STATE
+87.3,17.10,4,5000,10.00,true,false,60.6250,false,STATE
+87.4,17.00,4,5000,10.00,true,false,60.6250,false,STATE
+87.5,16.90,4,5000,10.00,true,false,60.6250,false,STATE
+87.6,16.80,4,5000,10.00,true,false,60.6250,false,STATE
+87.7,16.70,4,5000,10.00,true,false,60.6250,false,STATE
+87.8,16.60,4,5000,10.00,true,false,60.6250,false,STATE
+87.9,16.50,4,5000,10.00,true,false,60.6250,false,STATE
+88.0,16.40,4,5000,10.00,true,false,60.6250,false,STATE
+88.1,16.30,4,5000,10.00,true,false,60.6250,false,STATE
+88.2,16.20,4,5000,10.00,true,false,60.6250,false,STATE
+88.3,16.10,4,5000,10.00,true,false,60.6250,false,STATE
+88.4,16.00,4,5000,10.00,true,false,60.6250,false,STATE
+88.5,15.90,4,5000,10.00,true,false,60.6250,false,STATE
+88.6,15.80,4,5000,10.00,true,false,60.6250,false,STATE
+88.7,15.70,4,5000,10.00,true,false,60.6250,false,STATE
+88.8,15.60,4,5000,10.00,true,false,60.6250,false,STATE
+88.9,15.50,4,5000,10.00,true,false,60.6250,false,STATE
+89.0,15.40,4,5000,10.00,true,false,60.6250,false,STATE
+89.1,15.30,4,5000,10.00,true,false,60.6250,false,STATE
+89.2,15.20,4,5000,10.00,true,false,60.6250,false,STATE
+89.3,15.10,4,5000,10.00,true,false,60.6250,false,STATE
+89.4,15.00,4,5000,10.00,true,false,60.6250,false,STATE
+89.5,14.90,4,5000,10.00,true,false,60.6250,false,STATE
+89.6,14.80,4,5000,10.00,true,false,60.6250,false,STATE
+89.7,14.70,4,5000,10.00,true,false,60.6250,false,STATE
+89.8,14.60,4,5000,10.00,true,false,60.6250,false,STATE
+89.9,14.50,4,5000,10.00,true,false,60.6250,false,STATE
+90.0,14.40,4,5000,10.00,true,false,60.6250,false,STATE
+90.1,14.30,4,5000,10.00,true,false,60.6250,false,STATE
+90.2,14.20,4,5000,10.00,true,false,60.6250,false,STATE
+90.3,14.10,4,5000,10.00,true,false,60.6250,false,STATE
+90.4,14.00,4,5000,10.00,true,false,60.6250,false,STATE
+90.5,13.90,4,5000,10.00,true,false,60.6250,false,STATE
+90.6,13.80,4,5000,10.00,true,false,60.6250,false,STATE
+90.7,13.70,4,5000,10.00,true,false,60.6250,false,STATE
+90.8,13.60,4,5000,10.00,true,false,60.6250,false,STATE
+90.9,13.50,4,5000,10.00,true,false,60.6250,false,STATE
+91.0,13.40,4,5000,10.00,true,false,60.6250,false,STATE
+91.1,13.30,4,5000,10.00,true,false,60.6250,false,STATE
+91.2,13.20,4,5000,10.00,true,false,60.6250,false,STATE
+91.3,13.10,4,5000,10.00,true,false,60.6250,false,STATE
+91.4,13.00,4,5000,10.00,true,false,60.6250,false,STATE
+91.5,12.90,4,5000,10.00,true,false,60.6250,false,STATE
+91.6,12.80,4,5000,10.00,true,false,60.6250,false,STATE
+91.7,12.70,4,5000,10.00,true,false,60.6250,false,STATE
+91.8,12.60,4,5000,10.00,true,false,60.6250,false,STATE
+91.9,12.50,4,5000,10.00,true,false,60.6250,false,STATE
+92.0,12.40,4,5000,10.00,true,false,60.6250,false,STATE
+92.1,12.30,4,5000,10.00,true,false,60.6250,false,STATE
+92.2,12.20,4,5000,10.00,true,false,60.6250,false,STATE
+92.3,12.10,4,5000,10.00,true,false,60.6250,false,STATE
+92.4,12.00,4,5000,10.00,true,false,60.6250,false,STATE
+92.5,11.90,4,5000,10.00,true,false,60.6250,false,STATE
+92.6,11.80,4,5000,10.00,true,false,60.6250,false,STATE
+92.7,11.70,4,5000,10.00,true,false,60.6250,false,STATE
+92.8,11.60,4,5000,10.00,true,false,60.6250,false,STATE
+92.9,11.50,4,5000,10.00,true,false,60.6250,false,STATE
+93.0,11.40,4,5000,10.00,true,false,60.6250,false,STATE
+93.1,11.30,4,5000,10.00,true,false,60.6250,false,STATE
+93.2,11.20,4,5000,10.00,true,false,60.6250,false,STATE
+93.3,11.10,4,5000,10.00,true,false,60.6250,false,STATE
+93.4,11.00,4,5000,10.00,true,false,60.6250,false,STATE
+93.5,10.90,4,5000,10.00,true,false,60.6250,false,STATE
+93.6,10.80,4,5000,10.00,true,false,60.6250,false,STATE
+93.7,10.70,4,5000,10.00,true,false,60.6250,false,STATE
+93.8,10.60,4,5000,10.00,true,false,60.6250,false,STATE
+93.9,10.50,4,5000,10.00,true,false,60.6250,false,STATE
+94.0,10.40,4,5000,10.00,true,false,60.6250,false,STATE
+94.1,10.30,4,5000,10.00,true,false,60.6250,false,STATE
+94.2,10.20,4,5000,10.00,true,false,60.6250,false,STATE
+94.3,10.10,4,5000,10.00,true,false,60.6250,false,STATE
+94.3,10.00,4,5000,10.00,true,false,60.6250,true,REFILL_TRIGGERED (Need 6 chunks)
+94.3,10.00,4,5000,10.00,true,true,60.6250,true,CHUNK_REQUEST @ Q4 (Chunk 26, 6 remain)
+96.3,12.00,4,5000,10.00,true,true,63.1250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+96.3,12.00,4,5000,10.00,true,true,63.1250,true,CHUNK_REQUEST @ Q4 (Chunk 27, 5 remain)
+98.3,14.00,4,5000,10.00,true,true,65.6250,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+98.3,14.00,4,5000,10.00,true,true,65.6250,true,CHUNK_REQUEST @ Q4 (Chunk 28, 4 remain)
+107.6,8.70,4,5000,7.38,true,true,68.1300,true,CHUNK_COMPLETE @ Q4. Measured Tput: 2.15 Mbps
+107.6,8.70,4,5000,7.38,true,true,68.1300,true,CHUNK_REQUEST @ Q4 (Chunk 29, 3 remain)
+116.3,0.00,4,5000,7.38,false,false,68.5600,false,STALL (Buffer Empty)
+116.3,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+116.4,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+116.4,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+116.5,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+116.5,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+116.6,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+116.6,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+116.7,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+116.7,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+116.8,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+116.8,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+116.9,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+116.9,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.0,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.0,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.1,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.1,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.2,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.2,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.3,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.3,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.4,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.4,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.5,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.5,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.6,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.6,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.7,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.7,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.8,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.8,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+117.9,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+117.9,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+118.0,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+118.0,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+118.1,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+118.1,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+118.2,0.00,4,5000,7.38,false,false,68.5600,false,STATE
+118.2,0.00,4,5000,7.38,false,false,68.5600,false,REBUFFERING
+118.2,0.00,4,5000,7.38,false,false,68.5600,true,REFILL_TRIGGERED (Need 8 chunks)
+118.2,0.00,4,5000,7.38,false,false,68.5600,true,QUALITY_SWITCH from Q4 to Q0 (Tput: 7.38 Mbps)
+118.2,0.00,0,300,7.38,false,true,68.5600,true,CHUNK_REQUEST @ Q0 (Chunk 29, 8 remain)
+118.3,4.00,0,300,4.10,false,true,68.5650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.14 Mbps
+118.3,4.00,0,300,4.10,false,false,68.5650,true,QUALITY_SWITCH from Q0 to Q3 (Tput: 4.10 Mbps)
+118.3,4.00,3,2500,4.10,false,true,68.5650,true,CHUNK_REQUEST @ Q3 (Chunk 30, 7 remain)
+118.3,4.00,3,2500,4.10,true,true,68.5650,true,PLAYBACK_START
+122.3,0.00,3,2500,4.10,false,false,68.7600,false,STALL (Buffer Empty)
+122.3,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+122.4,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+122.4,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+122.5,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+122.5,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+122.6,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+122.6,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+122.7,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+122.7,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+122.8,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+122.8,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+122.9,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+122.9,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.0,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.0,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.1,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.1,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.2,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.2,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.3,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.3,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.4,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.4,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.5,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.5,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.6,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.6,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.7,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.7,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.8,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.8,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+123.9,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+123.9,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+124.0,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+124.0,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+124.1,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+124.1,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+124.2,0.00,3,2500,4.10,false,false,68.7600,false,STATE
+124.2,0.00,3,2500,4.10,false,false,68.7600,false,REBUFFERING
+124.2,0.00,3,2500,4.10,false,false,68.7600,true,REFILL_TRIGGERED (Need 8 chunks)
+124.2,0.00,3,2500,4.10,false,false,68.7600,true,QUALITY_SWITCH from Q3 to Q0 (Tput: 4.10 Mbps)
+124.2,0.00,0,300,4.10,false,true,68.7600,true,CHUNK_REQUEST @ Q0 (Chunk 30, 8 remain)
+124.3,4.00,0,300,0.86,false,true,68.7650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.30 Mbps
+124.3,4.00,0,300,0.86,false,false,68.7650,true,QUALITY_SWITCH from Q0 to Q1 (Tput: 0.86 Mbps)
+124.3,4.00,1,600,0.86,false,true,68.7650,true,CHUNK_REQUEST @ Q1 (Chunk 31, 7 remain)
+124.3,4.00,1,600,0.86,true,true,68.7650,true,PLAYBACK_START
+128.3,0.00,1,600,0.86,false,false,68.9600,false,STALL (Buffer Empty)
+128.3,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+128.4,0.00,1,600,0.86,false,false,68.9600,false,STATE
+128.4,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+128.5,0.00,1,600,0.86,false,false,68.9600,false,STATE
+128.5,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+128.6,0.00,1,600,0.86,false,false,68.9600,false,STATE
+128.6,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+128.7,0.00,1,600,0.86,false,false,68.9600,false,STATE
+128.7,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+128.8,0.00,1,600,0.86,false,false,68.9600,false,STATE
+128.8,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+128.9,0.00,1,600,0.86,false,false,68.9600,false,STATE
+128.9,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.0,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.0,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.1,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.1,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.2,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.2,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.3,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.3,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.4,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.4,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.5,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.5,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.6,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.6,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.7,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.7,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.8,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.8,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+129.9,0.00,1,600,0.86,false,false,68.9600,false,STATE
+129.9,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+130.0,0.00,1,600,0.86,false,false,68.9600,false,STATE
+130.0,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+130.1,0.00,1,600,0.86,false,false,68.9600,false,STATE
+130.1,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+130.2,0.00,1,600,0.86,false,false,68.9600,false,STATE
+130.2,0.00,1,600,0.86,false,false,68.9600,false,REBUFFERING
+130.2,0.00,1,600,0.86,false,false,68.9600,true,REFILL_TRIGGERED (Need 8 chunks)
+130.2,0.00,1,600,0.86,false,false,68.9600,true,QUALITY_SWITCH from Q1 to Q0 (Tput: 0.86 Mbps)
+130.2,0.00,0,300,0.86,false,true,68.9600,true,CHUNK_REQUEST @ Q0 (Chunk 31, 8 remain)
+130.3,4.00,0,300,0.25,false,true,68.9650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.30 Mbps
+130.3,4.00,0,300,0.25,false,true,68.9650,true,CHUNK_REQUEST @ Q0 (Chunk 32, 7 remain)
+130.3,4.00,0,300,0.25,true,true,68.9650,true,PLAYBACK_START
+133.3,5.00,0,300,0.33,true,true,69.1150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+133.3,5.00,0,300,0.33,true,true,69.1150,true,CHUNK_REQUEST @ Q0 (Chunk 33, 6 remain)
+136.3,6.00,0,300,0.37,true,true,69.2650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+136.3,6.00,0,300,0.37,true,true,69.2650,true,CHUNK_REQUEST @ Q0 (Chunk 34, 5 remain)
+139.3,7.00,0,300,0.40,true,true,69.4150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+139.3,7.00,0,300,0.40,true,true,69.4150,true,CHUNK_REQUEST @ Q0 (Chunk 35, 4 remain)
+142.3,8.00,0,300,0.40,true,true,69.5650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+142.3,8.00,0,300,0.40,true,true,69.5650,true,CHUNK_REQUEST @ Q0 (Chunk 36, 3 remain)
+145.3,9.00,0,300,0.40,true,true,69.7150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+145.3,9.00,0,300,0.40,true,true,69.7150,true,CHUNK_REQUEST @ Q0 (Chunk 37, 2 remain)
+148.3,10.00,0,300,0.40,true,true,69.8650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+148.3,10.00,0,300,0.40,true,true,69.8650,true,CHUNK_REQUEST @ Q0 (Chunk 38, 1 remain)
+151.3,11.00,0,300,0.40,true,true,70.0150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+151.3,11.00,0,300,0.40,true,false,70.0150,false,REFILL_COMPLETE (IDLE)
+151.4,11.00,0,300,0.40,true,false,70.0150,false,STATE
+151.5,10.90,0,300,0.40,true,false,70.0150,false,STATE
+151.6,10.80,0,300,0.40,true,false,70.0150,false,STATE
+151.7,10.70,0,300,0.40,true,false,70.0150,false,STATE
+151.8,10.60,0,300,0.40,true,false,70.0150,false,STATE
+151.9,10.50,0,300,0.40,true,false,70.0150,false,STATE
+152.0,10.40,0,300,0.40,true,false,70.0150,false,STATE
+152.1,10.30,0,300,0.40,true,false,70.0150,false,STATE
+152.2,10.20,0,300,0.40,true,false,70.0150,false,STATE
+152.3,10.10,0,300,0.40,true,false,70.0150,false,STATE
+152.4,10.00,0,300,0.40,true,false,70.0150,false,STATE
+152.4,9.90,0,300,0.40,true,false,70.0150,true,REFILL_TRIGGERED (Need 6 chunks)
+152.4,9.90,0,300,0.40,true,true,70.0150,true,CHUNK_REQUEST @ Q0 (Chunk 39, 6 remain)
+155.4,10.90,0,300,0.40,true,true,70.1650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+155.4,10.90,0,300,0.40,true,true,70.1650,true,CHUNK_REQUEST @ Q0 (Chunk 40, 5 remain)
+158.4,11.90,0,300,0.40,true,true,70.3150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+158.4,11.90,0,300,0.40,true,true,70.3150,true,CHUNK_REQUEST @ Q0 (Chunk 41, 4 remain)
+161.4,12.90,0,300,0.40,true,true,70.4650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+161.4,12.90,0,300,0.40,true,true,70.4650,true,CHUNK_REQUEST @ Q0 (Chunk 42, 3 remain)
+164.4,13.90,0,300,0.40,true,true,70.6150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+164.4,13.90,0,300,0.40,true,true,70.6150,true,CHUNK_REQUEST @ Q0 (Chunk 43, 2 remain)
+167.4,14.90,0,300,0.40,true,true,70.7650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+167.4,14.90,0,300,0.40,true,true,70.7650,true,CHUNK_REQUEST @ Q0 (Chunk 44, 1 remain)
+170.4,15.90,0,300,0.40,true,true,70.9150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+170.4,15.90,0,300,0.40,true,false,70.9150,false,REFILL_COMPLETE (IDLE)
+170.5,15.90,0,300,0.40,true,false,70.9150,false,STATE
+170.6,15.80,0,300,0.40,true,false,70.9150,false,STATE
+170.7,15.70,0,300,0.40,true,false,70.9150,false,STATE
+170.8,15.60,0,300,0.40,true,false,70.9150,false,STATE
+170.9,15.50,0,300,0.40,true,false,70.9150,false,STATE
+171.0,15.40,0,300,0.40,true,false,70.9150,false,STATE
+171.1,15.30,0,300,0.40,true,false,70.9150,false,STATE
+171.2,15.20,0,300,0.40,true,false,70.9150,false,STATE
+171.3,15.10,0,300,0.40,true,false,70.9150,false,STATE
+171.4,15.00,0,300,0.40,true,false,70.9150,false,STATE
+171.5,14.90,0,300,0.40,true,false,70.9150,false,STATE
+171.6,14.80,0,300,0.40,true,false,70.9150,false,STATE
+171.7,14.70,0,300,0.40,true,false,70.9150,false,STATE
+171.8,14.60,0,300,0.40,true,false,70.9150,false,STATE
+171.9,14.50,0,300,0.40,true,false,70.9150,false,STATE
+172.0,14.40,0,300,0.40,true,false,70.9150,false,STATE
+172.1,14.30,0,300,0.40,true,false,70.9150,false,STATE
+172.2,14.20,0,300,0.40,true,false,70.9150,false,STATE
+172.3,14.10,0,300,0.40,true,false,70.9150,false,STATE
+172.4,14.00,0,300,0.40,true,false,70.9150,false,STATE
+172.5,13.90,0,300,0.40,true,false,70.9150,false,STATE
+172.6,13.80,0,300,0.40,true,false,70.9150,false,STATE
+172.7,13.70,0,300,0.40,true,false,70.9150,false,STATE
+172.8,13.60,0,300,0.40,true,false,70.9150,false,STATE
+172.9,13.50,0,300,0.40,true,false,70.9150,false,STATE
+173.0,13.40,0,300,0.40,true,false,70.9150,false,STATE
+173.1,13.30,0,300,0.40,true,false,70.9150,false,STATE
+173.2,13.20,0,300,0.40,true,false,70.9150,false,STATE
+173.3,13.10,0,300,0.40,true,false,70.9150,false,STATE
+173.4,13.00,0,300,0.40,true,false,70.9150,false,STATE
+173.5,12.90,0,300,0.40,true,false,70.9150,false,STATE
+173.6,12.80,0,300,0.40,true,false,70.9150,false,STATE
+173.7,12.70,0,300,0.40,true,false,70.9150,false,STATE
+173.8,12.60,0,300,0.40,true,false,70.9150,false,STATE
+173.9,12.50,0,300,0.40,true,false,70.9150,false,STATE
+174.0,12.40,0,300,0.40,true,false,70.9150,false,STATE
+174.1,12.30,0,300,0.40,true,false,70.9150,false,STATE
+174.2,12.20,0,300,0.40,true,false,70.9150,false,STATE
+174.3,12.10,0,300,0.40,true,false,70.9150,false,STATE
+174.4,12.00,0,300,0.40,true,false,70.9150,false,STATE
+174.5,11.90,0,300,0.40,true,false,70.9150,false,STATE
+174.6,11.80,0,300,0.40,true,false,70.9150,false,STATE
+174.7,11.70,0,300,0.40,true,false,70.9150,false,STATE
+174.8,11.60,0,300,0.40,true,false,70.9150,false,STATE
+174.9,11.50,0,300,0.40,true,false,70.9150,false,STATE
+175.0,11.40,0,300,0.40,true,false,70.9150,false,STATE
+175.1,11.30,0,300,0.40,true,false,70.9150,false,STATE
+175.2,11.20,0,300,0.40,true,false,70.9150,false,STATE
+175.3,11.10,0,300,0.40,true,false,70.9150,false,STATE
+175.4,11.00,0,300,0.40,true,false,70.9150,false,STATE
+175.5,10.90,0,300,0.40,true,false,70.9150,false,STATE
+175.6,10.80,0,300,0.40,true,false,70.9150,false,STATE
+175.7,10.70,0,300,0.40,true,false,70.9150,false,STATE
+175.8,10.60,0,300,0.40,true,false,70.9150,false,STATE
+175.9,10.50,0,300,0.40,true,false,70.9150,false,STATE
+176.0,10.40,0,300,0.40,true,false,70.9150,false,STATE
+176.1,10.30,0,300,0.40,true,false,70.9150,false,STATE
+176.2,10.20,0,300,0.40,true,false,70.9150,false,STATE
+176.3,10.10,0,300,0.40,true,false,70.9150,false,STATE
+176.4,10.00,0,300,0.40,true,false,70.9150,false,STATE
+176.4,9.90,0,300,0.40,true,false,70.9150,true,REFILL_TRIGGERED (Need 6 chunks)
+176.4,9.90,0,300,0.40,true,true,70.9150,true,CHUNK_REQUEST @ Q0 (Chunk 45, 6 remain)
+179.4,10.90,0,300,0.40,true,true,71.0650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+179.4,10.90,0,300,0.40,true,true,71.0650,true,CHUNK_REQUEST @ Q0 (Chunk 46, 5 remain)
+182.4,11.90,0,300,0.40,true,true,71.2150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+182.4,11.90,0,300,0.40,true,true,71.2150,true,CHUNK_REQUEST @ Q0 (Chunk 47, 4 remain)
+185.4,12.90,0,300,0.40,true,true,71.3650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+185.4,12.90,0,300,0.40,true,true,71.3650,true,CHUNK_REQUEST @ Q0 (Chunk 48, 3 remain)
+188.4,13.90,0,300,0.40,true,true,71.5150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+188.4,13.90,0,300,0.40,true,true,71.5150,true,CHUNK_REQUEST @ Q0 (Chunk 49, 2 remain)
+191.4,14.90,0,300,0.40,true,true,71.6650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+191.4,14.90,0,300,0.40,true,true,71.6650,true,CHUNK_REQUEST @ Q0 (Chunk 50, 1 remain)
+194.4,15.90,0,300,0.40,true,true,71.8150,true,CHUNK_COMPLETE @ Q0. Measured Tput: 0.40 Mbps
+194.4,15.90,0,300,0.40,true,false,71.8150,false,REFILL_COMPLETE (IDLE)
+194.5,15.90,0,300,0.40,true,false,71.8150,false,STATE
+194.6,15.80,0,300,0.40,true,false,71.8150,false,STATE
+194.7,15.70,0,300,0.40,true,false,71.8150,false,STATE
+194.8,15.60,0,300,0.40,true,false,71.8150,false,STATE
+194.9,15.50,0,300,0.40,true,false,71.8150,false,STATE
+195.0,15.40,0,300,0.40,true,false,71.8150,false,STATE
+195.1,15.30,0,300,0.40,true,false,71.8150,false,STATE
+195.2,15.20,0,300,0.40,true,false,71.8150,false,STATE
+195.3,15.10,0,300,0.40,true,false,71.8150,false,STATE
+195.4,15.00,0,300,0.40,true,false,71.8150,false,STATE
+195.5,14.90,0,300,0.40,true,false,71.8150,false,STATE
+195.6,14.80,0,300,0.40,true,false,71.8150,false,STATE
+195.7,14.70,0,300,0.40,true,false,71.8150,false,STATE
+195.8,14.60,0,300,0.40,true,false,71.8150,false,STATE
+195.9,14.50,0,300,0.40,true,false,71.8150,false,STATE
+196.0,14.40,0,300,0.40,true,false,71.8150,false,STATE
+196.1,14.30,0,300,0.40,true,false,71.8150,false,STATE
+196.2,14.20,0,300,0.40,true,false,71.8150,false,STATE
+196.3,14.10,0,300,0.40,true,false,71.8150,false,STATE
+196.4,14.00,0,300,0.40,true,false,71.8150,false,STATE
+196.5,13.90,0,300,0.40,true,false,71.8150,false,STATE
+196.6,13.80,0,300,0.40,true,false,71.8150,false,STATE
+196.7,13.70,0,300,0.40,true,false,71.8150,false,STATE
+196.8,13.60,0,300,0.40,true,false,71.8150,false,STATE
+196.9,13.50,0,300,0.40,true,false,71.8150,false,STATE
+197.0,13.40,0,300,0.40,true,false,71.8150,false,STATE
+197.1,13.30,0,300,0.40,true,false,71.8150,false,STATE
+197.2,13.20,0,300,0.40,true,false,71.8150,false,STATE
+197.3,13.10,0,300,0.40,true,false,71.8150,false,STATE
+197.4,13.00,0,300,0.40,true,false,71.8150,false,STATE
+197.5,12.90,0,300,0.40,true,false,71.8150,false,STATE
+197.6,12.80,0,300,0.40,true,false,71.8150,false,STATE
+197.7,12.70,0,300,0.40,true,false,71.8150,false,STATE
+197.8,12.60,0,300,0.40,true,false,71.8150,false,STATE
+197.9,12.50,0,300,0.40,true,false,71.8150,false,STATE
+198.0,12.40,0,300,0.40,true,false,71.8150,false,STATE
+198.1,12.30,0,300,0.40,true,false,71.8150,false,STATE
+198.2,12.20,0,300,0.40,true,false,71.8150,false,STATE
+198.3,12.10,0,300,0.40,true,false,71.8150,false,STATE
+198.4,12.00,0,300,0.40,true,false,71.8150,false,STATE
+198.5,11.90,0,300,0.40,true,false,71.8150,false,STATE
+198.6,11.80,0,300,0.40,true,false,71.8150,false,STATE
+198.7,11.70,0,300,0.40,true,false,71.8150,false,STATE
+198.8,11.60,0,300,0.40,true,false,71.8150,false,STATE
+198.9,11.50,0,300,0.40,true,false,71.8150,false,STATE
+199.0,11.40,0,300,0.40,true,false,71.8150,false,STATE
+199.1,11.30,0,300,0.40,true,false,71.8150,false,STATE
+199.2,11.20,0,300,0.40,true,false,71.8150,false,STATE
+199.3,11.10,0,300,0.40,true,false,71.8150,false,STATE
+199.4,11.00,0,300,0.40,true,false,71.8150,false,STATE
+199.5,10.90,0,300,0.40,true,false,71.8150,false,STATE
+199.6,10.80,0,300,0.40,true,false,71.8150,false,STATE
+199.7,10.70,0,300,0.40,true,false,71.8150,false,STATE
+199.8,10.60,0,300,0.40,true,false,71.8150,false,STATE
+199.9,10.50,0,300,0.40,true,false,71.8150,false,STATE
+200.0,10.40,0,300,0.40,true,false,71.8150,false,STATE
+200.1,10.30,0,300,0.40,true,false,71.8150,false,STATE
+200.2,10.20,0,300,0.40,true,false,71.8150,false,STATE
+200.3,10.10,0,300,0.40,true,false,71.8150,false,STATE
+200.4,10.00,0,300,0.40,true,false,71.8150,false,STATE
+200.4,9.90,0,300,0.40,true,false,71.8150,true,REFILL_TRIGGERED (Need 6 chunks)
+200.4,9.90,0,300,0.40,true,true,71.8150,true,CHUNK_REQUEST @ Q0 (Chunk 51, 6 remain)
+200.6,13.70,0,300,2.27,true,true,72.0650,true,CHUNK_COMPLETE @ Q0. Measured Tput: 6.00 Mbps
+200.6,13.70,0,300,2.27,true,false,72.0650,true,QUALITY_SWITCH from Q0 to Q2 (Tput: 2.27 Mbps)
+200.6,13.70,2,1200,2.27,true,true,72.0650,true,CHUNK_REQUEST @ Q2 (Chunk 52, 5 remain)
+201.1,17.20,2,1200,5.33,true,true,72.6900,true,CHUNK_COMPLETE @ Q2. Measured Tput: 9.60 Mbps
+201.1,17.20,2,1200,5.33,true,false,72.6900,true,QUALITY_SWITCH from Q2 to Q3 (Tput: 5.33 Mbps)
+201.1,17.20,3,2500,5.33,true,true,72.6900,true,CHUNK_REQUEST @ Q3 (Chunk 53, 4 remain)
+202.1,20.20,3,2500,8.53,true,true,73.9400,true,CHUNK_COMPLETE @ Q3. Measured Tput: 10.00 Mbps
+202.1,20.20,3,2500,8.53,true,false,73.9400,true,QUALITY_SWITCH from Q3 to Q4 (Tput: 8.53 Mbps)
+202.1,20.20,4,5000,8.53,true,true,73.9400,true,CHUNK_REQUEST @ Q4 (Chunk 54, 3 remain)
+204.1,22.20,4,5000,9.87,true,true,76.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+204.1,22.20,4,5000,9.87,true,true,76.4400,true,CHUNK_REQUEST @ Q4 (Chunk 55, 2 remain)
+206.1,24.20,4,5000,10.00,true,true,78.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+206.1,24.20,4,5000,10.00,true,true,78.9400,true,CHUNK_REQUEST @ Q4 (Chunk 56, 1 remain)
+208.1,26.20,4,5000,10.00,true,true,81.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+208.1,26.20,4,5000,10.00,true,false,81.4400,false,REFILL_COMPLETE (IDLE)
+208.2,26.20,4,5000,10.00,true,false,81.4400,false,STATE
+208.3,26.10,4,5000,10.00,true,false,81.4400,false,STATE
+208.4,26.00,4,5000,10.00,true,false,81.4400,false,STATE
+208.5,25.90,4,5000,10.00,true,false,81.4400,false,STATE
+208.6,25.80,4,5000,10.00,true,false,81.4400,false,STATE
+208.7,25.70,4,5000,10.00,true,false,81.4400,false,STATE
+208.8,25.60,4,5000,10.00,true,false,81.4400,false,STATE
+208.9,25.50,4,5000,10.00,true,false,81.4400,false,STATE
+209.0,25.40,4,5000,10.00,true,false,81.4400,false,STATE
+209.1,25.30,4,5000,10.00,true,false,81.4400,false,STATE
+209.2,25.20,4,5000,10.00,true,false,81.4400,false,STATE
+209.3,25.10,4,5000,10.00,true,false,81.4400,false,STATE
+209.4,25.00,4,5000,10.00,true,false,81.4400,false,STATE
+209.5,24.90,4,5000,10.00,true,false,81.4400,false,STATE
+209.6,24.80,4,5000,10.00,true,false,81.4400,false,STATE
+209.7,24.70,4,5000,10.00,true,false,81.4400,false,STATE
+209.8,24.60,4,5000,10.00,true,false,81.4400,false,STATE
+209.9,24.50,4,5000,10.00,true,false,81.4400,false,STATE
+210.0,24.40,4,5000,10.00,true,false,81.4400,false,STATE
+210.1,24.30,4,5000,10.00,true,false,81.4400,false,STATE
+210.2,24.20,4,5000,10.00,true,false,81.4400,false,STATE
+210.3,24.10,4,5000,10.00,true,false,81.4400,false,STATE
+210.4,24.00,4,5000,10.00,true,false,81.4400,false,STATE
+210.5,23.90,4,5000,10.00,true,false,81.4400,false,STATE
+210.6,23.80,4,5000,10.00,true,false,81.4400,false,STATE
+210.7,23.70,4,5000,10.00,true,false,81.4400,false,STATE
+210.8,23.60,4,5000,10.00,true,false,81.4400,false,STATE
+210.9,23.50,4,5000,10.00,true,false,81.4400,false,STATE
+211.0,23.40,4,5000,10.00,true,false,81.4400,false,STATE
+211.1,23.30,4,5000,10.00,true,false,81.4400,false,STATE
+211.2,23.20,4,5000,10.00,true,false,81.4400,false,STATE
+211.3,23.10,4,5000,10.00,true,false,81.4400,false,STATE
+211.4,23.00,4,5000,10.00,true,false,81.4400,false,STATE
+211.5,22.90,4,5000,10.00,true,false,81.4400,false,STATE
+211.6,22.80,4,5000,10.00,true,false,81.4400,false,STATE
+211.7,22.70,4,5000,10.00,true,false,81.4400,false,STATE
+211.8,22.60,4,5000,10.00,true,false,81.4400,false,STATE
+211.9,22.50,4,5000,10.00,true,false,81.4400,false,STATE
+212.0,22.40,4,5000,10.00,true,false,81.4400,false,STATE
+212.1,22.30,4,5000,10.00,true,false,81.4400,false,STATE
+212.2,22.20,4,5000,10.00,true,false,81.4400,false,STATE
+212.3,22.10,4,5000,10.00,true,false,81.4400,false,STATE
+212.4,22.00,4,5000,10.00,true,false,81.4400,false,STATE
+212.5,21.90,4,5000,10.00,true,false,81.4400,false,STATE
+212.6,21.80,4,5000,10.00,true,false,81.4400,false,STATE
+212.7,21.70,4,5000,10.00,true,false,81.4400,false,STATE
+212.8,21.60,4,5000,10.00,true,false,81.4400,false,STATE
+212.9,21.50,4,5000,10.00,true,false,81.4400,false,STATE
+213.0,21.40,4,5000,10.00,true,false,81.4400,false,STATE
+213.1,21.30,4,5000,10.00,true,false,81.4400,false,STATE
+213.2,21.20,4,5000,10.00,true,false,81.4400,false,STATE
+213.3,21.10,4,5000,10.00,true,false,81.4400,false,STATE
+213.4,21.00,4,5000,10.00,true,false,81.4400,false,STATE
+213.5,20.90,4,5000,10.00,true,false,81.4400,false,STATE
+213.6,20.80,4,5000,10.00,true,false,81.4400,false,STATE
+213.7,20.70,4,5000,10.00,true,false,81.4400,false,STATE
+213.8,20.60,4,5000,10.00,true,false,81.4400,false,STATE
+213.9,20.50,4,5000,10.00,true,false,81.4400,false,STATE
+214.0,20.40,4,5000,10.00,true,false,81.4400,false,STATE
+214.1,20.30,4,5000,10.00,true,false,81.4400,false,STATE
+214.2,20.20,4,5000,10.00,true,false,81.4400,false,STATE
+214.3,20.10,4,5000,10.00,true,false,81.4400,false,STATE
+214.4,20.00,4,5000,10.00,true,false,81.4400,false,STATE
+214.5,19.90,4,5000,10.00,true,false,81.4400,false,STATE
+214.6,19.80,4,5000,10.00,true,false,81.4400,false,STATE
+214.7,19.70,4,5000,10.00,true,false,81.4400,false,STATE
+214.8,19.60,4,5000,10.00,true,false,81.4400,false,STATE
+214.9,19.50,4,5000,10.00,true,false,81.4400,false,STATE
+215.0,19.40,4,5000,10.00,true,false,81.4400,false,STATE
+215.1,19.30,4,5000,10.00,true,false,81.4400,false,STATE
+215.2,19.20,4,5000,10.00,true,false,81.4400,false,STATE
+215.3,19.10,4,5000,10.00,true,false,81.4400,false,STATE
+215.4,19.00,4,5000,10.00,true,false,81.4400,false,STATE
+215.5,18.90,4,5000,10.00,true,false,81.4400,false,STATE
+215.6,18.80,4,5000,10.00,true,false,81.4400,false,STATE
+215.7,18.70,4,5000,10.00,true,false,81.4400,false,STATE
+215.8,18.60,4,5000,10.00,true,false,81.4400,false,STATE
+215.9,18.50,4,5000,10.00,true,false,81.4400,false,STATE
+216.0,18.40,4,5000,10.00,true,false,81.4400,false,STATE
+216.1,18.30,4,5000,10.00,true,false,81.4400,false,STATE
+216.2,18.20,4,5000,10.00,true,false,81.4400,false,STATE
+216.3,18.10,4,5000,10.00,true,false,81.4400,false,STATE
+216.4,18.00,4,5000,10.00,true,false,81.4400,false,STATE
+216.5,17.90,4,5000,10.00,true,false,81.4400,false,STATE
+216.6,17.80,4,5000,10.00,true,false,81.4400,false,STATE
+216.7,17.70,4,5000,10.00,true,false,81.4400,false,STATE
+216.8,17.60,4,5000,10.00,true,false,81.4400,false,STATE
+216.9,17.50,4,5000,10.00,true,false,81.4400,false,STATE
+217.0,17.40,4,5000,10.00,true,false,81.4400,false,STATE
+217.1,17.30,4,5000,10.00,true,false,81.4400,false,STATE
+217.2,17.20,4,5000,10.00,true,false,81.4400,false,STATE
+217.3,17.10,4,5000,10.00,true,false,81.4400,false,STATE
+217.4,17.00,4,5000,10.00,true,false,81.4400,false,STATE
+217.5,16.90,4,5000,10.00,true,false,81.4400,false,STATE
+217.6,16.80,4,5000,10.00,true,false,81.4400,false,STATE
+217.7,16.70,4,5000,10.00,true,false,81.4400,false,STATE
+217.8,16.60,4,5000,10.00,true,false,81.4400,false,STATE
+217.9,16.50,4,5000,10.00,true,false,81.4400,false,STATE
+218.0,16.40,4,5000,10.00,true,false,81.4400,false,STATE
+218.1,16.30,4,5000,10.00,true,false,81.4400,false,STATE
+218.2,16.20,4,5000,10.00,true,false,81.4400,false,STATE
+218.3,16.10,4,5000,10.00,true,false,81.4400,false,STATE
+218.4,16.00,4,5000,10.00,true,false,81.4400,false,STATE
+218.5,15.90,4,5000,10.00,true,false,81.4400,false,STATE
+218.6,15.80,4,5000,10.00,true,false,81.4400,false,STATE
+218.7,15.70,4,5000,10.00,true,false,81.4400,false,STATE
+218.8,15.60,4,5000,10.00,true,false,81.4400,false,STATE
+218.9,15.50,4,5000,10.00,true,false,81.4400,false,STATE
+219.0,15.40,4,5000,10.00,true,false,81.4400,false,STATE
+219.1,15.30,4,5000,10.00,true,false,81.4400,false,STATE
+219.2,15.20,4,5000,10.00,true,false,81.4400,false,STATE
+219.3,15.10,4,5000,10.00,true,false,81.4400,false,STATE
+219.4,15.00,4,5000,10.00,true,false,81.4400,false,STATE
+219.5,14.90,4,5000,10.00,true,false,81.4400,false,STATE
+219.6,14.80,4,5000,10.00,true,false,81.4400,false,STATE
+219.7,14.70,4,5000,10.00,true,false,81.4400,false,STATE
+219.8,14.60,4,5000,10.00,true,false,81.4400,false,STATE
+219.9,14.50,4,5000,10.00,true,false,81.4400,false,STATE
+220.0,14.40,4,5000,10.00,true,false,81.4400,false,STATE
+220.1,14.30,4,5000,10.00,true,false,81.4400,false,STATE
+220.2,14.20,4,5000,10.00,true,false,81.4400,false,STATE
+220.3,14.10,4,5000,10.00,true,false,81.4400,false,STATE
+220.4,14.00,4,5000,10.00,true,false,81.4400,false,STATE
+220.5,13.90,4,5000,10.00,true,false,81.4400,false,STATE
+220.6,13.80,4,5000,10.00,true,false,81.4400,false,STATE
+220.7,13.70,4,5000,10.00,true,false,81.4400,false,STATE
+220.8,13.60,4,5000,10.00,true,false,81.4400,false,STATE
+220.9,13.50,4,5000,10.00,true,false,81.4400,false,STATE
+221.0,13.40,4,5000,10.00,true,false,81.4400,false,STATE
+221.1,13.30,4,5000,10.00,true,false,81.4400,false,STATE
+221.2,13.20,4,5000,10.00,true,false,81.4400,false,STATE
+221.3,13.10,4,5000,10.00,true,false,81.4400,false,STATE
+221.4,13.00,4,5000,10.00,true,false,81.4400,false,STATE
+221.5,12.90,4,5000,10.00,true,false,81.4400,false,STATE
+221.6,12.80,4,5000,10.00,true,false,81.4400,false,STATE
+221.7,12.70,4,5000,10.00,true,false,81.4400,false,STATE
+221.8,12.60,4,5000,10.00,true,false,81.4400,false,STATE
+221.9,12.50,4,5000,10.00,true,false,81.4400,false,STATE
+222.0,12.40,4,5000,10.00,true,false,81.4400,false,STATE
+222.1,12.30,4,5000,10.00,true,false,81.4400,false,STATE
+222.2,12.20,4,5000,10.00,true,false,81.4400,false,STATE
+222.3,12.10,4,5000,10.00,true,false,81.4400,false,STATE
+222.4,12.00,4,5000,10.00,true,false,81.4400,false,STATE
+222.5,11.90,4,5000,10.00,true,false,81.4400,false,STATE
+222.6,11.80,4,5000,10.00,true,false,81.4400,false,STATE
+222.7,11.70,4,5000,10.00,true,false,81.4400,false,STATE
+222.8,11.60,4,5000,10.00,true,false,81.4400,false,STATE
+222.9,11.50,4,5000,10.00,true,false,81.4400,false,STATE
+223.0,11.40,4,5000,10.00,true,false,81.4400,false,STATE
+223.1,11.30,4,5000,10.00,true,false,81.4400,false,STATE
+223.2,11.20,4,5000,10.00,true,false,81.4400,false,STATE
+223.3,11.10,4,5000,10.00,true,false,81.4400,false,STATE
+223.4,11.00,4,5000,10.00,true,false,81.4400,false,STATE
+223.5,10.90,4,5000,10.00,true,false,81.4400,false,STATE
+223.6,10.80,4,5000,10.00,true,false,81.4400,false,STATE
+223.7,10.70,4,5000,10.00,true,false,81.4400,false,STATE
+223.8,10.60,4,5000,10.00,true,false,81.4400,false,STATE
+223.9,10.50,4,5000,10.00,true,false,81.4400,false,STATE
+224.0,10.40,4,5000,10.00,true,false,81.4400,false,STATE
+224.1,10.30,4,5000,10.00,true,false,81.4400,false,STATE
+224.2,10.20,4,5000,10.00,true,false,81.4400,false,STATE
+224.3,10.10,4,5000,10.00,true,false,81.4400,false,STATE
+224.4,10.00,4,5000,10.00,true,false,81.4400,false,STATE
+224.4,9.90,4,5000,10.00,true,false,81.4400,true,REFILL_TRIGGERED (Need 6 chunks)
+224.4,9.90,4,5000,10.00,true,true,81.4400,true,CHUNK_REQUEST @ Q4 (Chunk 57, 6 remain)
+226.4,11.90,4,5000,10.00,true,true,83.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+226.4,11.90,4,5000,10.00,true,true,83.9400,true,CHUNK_REQUEST @ Q4 (Chunk 58, 5 remain)
+228.4,13.90,4,5000,10.00,true,true,86.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+228.4,13.90,4,5000,10.00,true,true,86.4400,true,CHUNK_REQUEST @ Q4 (Chunk 59, 4 remain)
+230.4,15.90,4,5000,10.00,true,true,88.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+230.4,15.90,4,5000,10.00,true,true,88.9400,true,CHUNK_REQUEST @ Q4 (Chunk 60, 3 remain)
+232.4,17.90,4,5000,10.00,true,true,91.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+232.4,17.90,4,5000,10.00,true,true,91.4400,true,CHUNK_REQUEST @ Q4 (Chunk 61, 2 remain)
+234.4,19.90,4,5000,10.00,true,true,93.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+234.4,19.90,4,5000,10.00,true,true,93.9400,true,CHUNK_REQUEST @ Q4 (Chunk 62, 1 remain)
+236.4,21.90,4,5000,10.00,true,true,96.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+236.4,21.90,4,5000,10.00,true,false,96.4400,false,REFILL_COMPLETE (IDLE)
+236.5,21.90,4,5000,10.00,true,false,96.4400,false,STATE
+236.6,21.80,4,5000,10.00,true,false,96.4400,false,STATE
+236.7,21.70,4,5000,10.00,true,false,96.4400,false,STATE
+236.8,21.60,4,5000,10.00,true,false,96.4400,false,STATE
+236.9,21.50,4,5000,10.00,true,false,96.4400,false,STATE
+237.0,21.40,4,5000,10.00,true,false,96.4400,false,STATE
+237.1,21.30,4,5000,10.00,true,false,96.4400,false,STATE
+237.2,21.20,4,5000,10.00,true,false,96.4400,false,STATE
+237.3,21.10,4,5000,10.00,true,false,96.4400,false,STATE
+237.4,21.00,4,5000,10.00,true,false,96.4400,false,STATE
+237.5,20.90,4,5000,10.00,true,false,96.4400,false,STATE
+237.6,20.80,4,5000,10.00,true,false,96.4400,false,STATE
+237.7,20.70,4,5000,10.00,true,false,96.4400,false,STATE
+237.8,20.60,4,5000,10.00,true,false,96.4400,false,STATE
+237.9,20.50,4,5000,10.00,true,false,96.4400,false,STATE
+238.0,20.40,4,5000,10.00,true,false,96.4400,false,STATE
+238.1,20.30,4,5000,10.00,true,false,96.4400,false,STATE
+238.2,20.20,4,5000,10.00,true,false,96.4400,false,STATE
+238.3,20.10,4,5000,10.00,true,false,96.4400,false,STATE
+238.4,20.00,4,5000,10.00,true,false,96.4400,false,STATE
+238.5,19.90,4,5000,10.00,true,false,96.4400,false,STATE
+238.6,19.80,4,5000,10.00,true,false,96.4400,false,STATE
+238.7,19.70,4,5000,10.00,true,false,96.4400,false,STATE
+238.8,19.60,4,5000,10.00,true,false,96.4400,false,STATE
+238.9,19.50,4,5000,10.00,true,false,96.4400,false,STATE
+239.0,19.40,4,5000,10.00,true,false,96.4400,false,STATE
+239.1,19.30,4,5000,10.00,true,false,96.4400,false,STATE
+239.2,19.20,4,5000,10.00,true,false,96.4400,false,STATE
+239.3,19.10,4,5000,10.00,true,false,96.4400,false,STATE
+239.4,19.00,4,5000,10.00,true,false,96.4400,false,STATE
+239.5,18.90,4,5000,10.00,true,false,96.4400,false,STATE
+239.6,18.80,4,5000,10.00,true,false,96.4400,false,STATE
+239.7,18.70,4,5000,10.00,true,false,96.4400,false,STATE
+239.8,18.60,4,5000,10.00,true,false,96.4400,false,STATE
+239.9,18.50,4,5000,10.00,true,false,96.4400,false,STATE
+240.0,18.40,4,5000,10.00,true,false,96.4400,false,STATE
+240.1,18.30,4,5000,10.00,true,false,96.4400,false,STATE
+240.2,18.20,4,5000,10.00,true,false,96.4400,false,STATE
+240.3,18.10,4,5000,10.00,true,false,96.4400,false,STATE
+240.4,18.00,4,5000,10.00,true,false,96.4400,false,STATE
+240.5,17.90,4,5000,10.00,true,false,96.4400,false,STATE
+240.6,17.80,4,5000,10.00,true,false,96.4400,false,STATE
+240.7,17.70,4,5000,10.00,true,false,96.4400,false,STATE
+240.8,17.60,4,5000,10.00,true,false,96.4400,false,STATE
+240.9,17.50,4,5000,10.00,true,false,96.4400,false,STATE
+241.0,17.40,4,5000,10.00,true,false,96.4400,false,STATE
+241.1,17.30,4,5000,10.00,true,false,96.4400,false,STATE
+241.2,17.20,4,5000,10.00,true,false,96.4400,false,STATE
+241.3,17.10,4,5000,10.00,true,false,96.4400,false,STATE
+241.4,17.00,4,5000,10.00,true,false,96.4400,false,STATE
+241.5,16.90,4,5000,10.00,true,false,96.4400,false,STATE
+241.6,16.80,4,5000,10.00,true,false,96.4400,false,STATE
+241.7,16.70,4,5000,10.00,true,false,96.4400,false,STATE
+241.8,16.60,4,5000,10.00,true,false,96.4400,false,STATE
+241.9,16.50,4,5000,10.00,true,false,96.4400,false,STATE
+242.0,16.40,4,5000,10.00,true,false,96.4400,false,STATE
+242.1,16.30,4,5000,10.00,true,false,96.4400,false,STATE
+242.2,16.20,4,5000,10.00,true,false,96.4400,false,STATE
+242.3,16.10,4,5000,10.00,true,false,96.4400,false,STATE
+242.4,16.00,4,5000,10.00,true,false,96.4400,false,STATE
+242.5,15.90,4,5000,10.00,true,false,96.4400,false,STATE
+242.6,15.80,4,5000,10.00,true,false,96.4400,false,STATE
+242.7,15.70,4,5000,10.00,true,false,96.4400,false,STATE
+242.8,15.60,4,5000,10.00,true,false,96.4400,false,STATE
+242.9,15.50,4,5000,10.00,true,false,96.4400,false,STATE
+243.0,15.40,4,5000,10.00,true,false,96.4400,false,STATE
+243.1,15.30,4,5000,10.00,true,false,96.4400,false,STATE
+243.2,15.20,4,5000,10.00,true,false,96.4400,false,STATE
+243.3,15.10,4,5000,10.00,true,false,96.4400,false,STATE
+243.4,15.00,4,5000,10.00,true,false,96.4400,false,STATE
+243.5,14.90,4,5000,10.00,true,false,96.4400,false,STATE
+243.6,14.80,4,5000,10.00,true,false,96.4400,false,STATE
+243.7,14.70,4,5000,10.00,true,false,96.4400,false,STATE
+243.8,14.60,4,5000,10.00,true,false,96.4400,false,STATE
+243.9,14.50,4,5000,10.00,true,false,96.4400,false,STATE
+244.0,14.40,4,5000,10.00,true,false,96.4400,false,STATE
+244.1,14.30,4,5000,10.00,true,false,96.4400,false,STATE
+244.2,14.20,4,5000,10.00,true,false,96.4400,false,STATE
+244.3,14.10,4,5000,10.00,true,false,96.4400,false,STATE
+244.4,14.00,4,5000,10.00,true,false,96.4400,false,STATE
+244.5,13.90,4,5000,10.00,true,false,96.4400,false,STATE
+244.6,13.80,4,5000,10.00,true,false,96.4400,false,STATE
+244.7,13.70,4,5000,10.00,true,false,96.4400,false,STATE
+244.8,13.60,4,5000,10.00,true,false,96.4400,false,STATE
+244.9,13.50,4,5000,10.00,true,false,96.4400,false,STATE
+245.0,13.40,4,5000,10.00,true,false,96.4400,false,STATE
+245.1,13.30,4,5000,10.00,true,false,96.4400,false,STATE
+245.2,13.20,4,5000,10.00,true,false,96.4400,false,STATE
+245.3,13.10,4,5000,10.00,true,false,96.4400,false,STATE
+245.4,13.00,4,5000,10.00,true,false,96.4400,false,STATE
+245.5,12.90,4,5000,10.00,true,false,96.4400,false,STATE
+245.6,12.80,4,5000,10.00,true,false,96.4400,false,STATE
+245.7,12.70,4,5000,10.00,true,false,96.4400,false,STATE
+245.8,12.60,4,5000,10.00,true,false,96.4400,false,STATE
+245.9,12.50,4,5000,10.00,true,false,96.4400,false,STATE
+246.0,12.40,4,5000,10.00,true,false,96.4400,false,STATE
+246.1,12.30,4,5000,10.00,true,false,96.4400,false,STATE
+246.2,12.20,4,5000,10.00,true,false,96.4400,false,STATE
+246.3,12.10,4,5000,10.00,true,false,96.4400,false,STATE
+246.4,12.00,4,5000,10.00,true,false,96.4400,false,STATE
+246.5,11.90,4,5000,10.00,true,false,96.4400,false,STATE
+246.6,11.80,4,5000,10.00,true,false,96.4400,false,STATE
+246.7,11.70,4,5000,10.00,true,false,96.4400,false,STATE
+246.8,11.60,4,5000,10.00,true,false,96.4400,false,STATE
+246.9,11.50,4,5000,10.00,true,false,96.4400,false,STATE
+247.0,11.40,4,5000,10.00,true,false,96.4400,false,STATE
+247.1,11.30,4,5000,10.00,true,false,96.4400,false,STATE
+247.2,11.20,4,5000,10.00,true,false,96.4400,false,STATE
+247.3,11.10,4,5000,10.00,true,false,96.4400,false,STATE
+247.4,11.00,4,5000,10.00,true,false,96.4400,false,STATE
+247.5,10.90,4,5000,10.00,true,false,96.4400,false,STATE
+247.6,10.80,4,5000,10.00,true,false,96.4400,false,STATE
+247.7,10.70,4,5000,10.00,true,false,96.4400,false,STATE
+247.8,10.60,4,5000,10.00,true,false,96.4400,false,STATE
+247.9,10.50,4,5000,10.00,true,false,96.4400,false,STATE
+248.0,10.40,4,5000,10.00,true,false,96.4400,false,STATE
+248.1,10.30,4,5000,10.00,true,false,96.4400,false,STATE
+248.2,10.20,4,5000,10.00,true,false,96.4400,false,STATE
+248.3,10.10,4,5000,10.00,true,false,96.4400,false,STATE
+248.3,10.00,4,5000,10.00,true,false,96.4400,true,REFILL_TRIGGERED (Need 6 chunks)
+248.3,10.00,4,5000,10.00,true,true,96.4400,true,CHUNK_REQUEST @ Q4 (Chunk 63, 6 remain)
+250.3,12.00,4,5000,10.00,true,true,98.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+250.3,12.00,4,5000,10.00,true,true,98.9400,true,CHUNK_REQUEST @ Q4 (Chunk 64, 5 remain)
+252.3,14.00,4,5000,10.00,true,true,101.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+252.3,14.00,4,5000,10.00,true,true,101.4400,true,CHUNK_REQUEST @ Q4 (Chunk 65, 4 remain)
+254.3,16.00,4,5000,10.00,true,true,103.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+254.3,16.00,4,5000,10.00,true,true,103.9400,true,CHUNK_REQUEST @ Q4 (Chunk 66, 3 remain)
+256.3,18.00,4,5000,10.00,true,true,106.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+256.3,18.00,4,5000,10.00,true,true,106.4400,true,CHUNK_REQUEST @ Q4 (Chunk 67, 2 remain)
+258.3,20.00,4,5000,10.00,true,true,108.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+258.3,20.00,4,5000,10.00,true,true,108.9400,true,CHUNK_REQUEST @ Q4 (Chunk 68, 1 remain)
+260.3,22.00,4,5000,10.00,true,true,111.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+260.3,22.00,4,5000,10.00,true,false,111.4400,false,REFILL_COMPLETE (IDLE)
+260.4,22.00,4,5000,10.00,true,false,111.4400,false,STATE
+260.5,21.90,4,5000,10.00,true,false,111.4400,false,STATE
+260.6,21.80,4,5000,10.00,true,false,111.4400,false,STATE
+260.7,21.70,4,5000,10.00,true,false,111.4400,false,STATE
+260.8,21.60,4,5000,10.00,true,false,111.4400,false,STATE
+260.9,21.50,4,5000,10.00,true,false,111.4400,false,STATE
+261.0,21.40,4,5000,10.00,true,false,111.4400,false,STATE
+261.1,21.30,4,5000,10.00,true,false,111.4400,false,STATE
+261.2,21.20,4,5000,10.00,true,false,111.4400,false,STATE
+261.3,21.10,4,5000,10.00,true,false,111.4400,false,STATE
+261.4,21.00,4,5000,10.00,true,false,111.4400,false,STATE
+261.5,20.90,4,5000,10.00,true,false,111.4400,false,STATE
+261.6,20.80,4,5000,10.00,true,false,111.4400,false,STATE
+261.7,20.70,4,5000,10.00,true,false,111.4400,false,STATE
+261.8,20.60,4,5000,10.00,true,false,111.4400,false,STATE
+261.9,20.50,4,5000,10.00,true,false,111.4400,false,STATE
+262.0,20.40,4,5000,10.00,true,false,111.4400,false,STATE
+262.1,20.30,4,5000,10.00,true,false,111.4400,false,STATE
+262.2,20.20,4,5000,10.00,true,false,111.4400,false,STATE
+262.3,20.10,4,5000,10.00,true,false,111.4400,false,STATE
+262.4,20.00,4,5000,10.00,true,false,111.4400,false,STATE
+262.5,19.90,4,5000,10.00,true,false,111.4400,false,STATE
+262.6,19.80,4,5000,10.00,true,false,111.4400,false,STATE
+262.7,19.70,4,5000,10.00,true,false,111.4400,false,STATE
+262.8,19.60,4,5000,10.00,true,false,111.4400,false,STATE
+262.9,19.50,4,5000,10.00,true,false,111.4400,false,STATE
+263.0,19.40,4,5000,10.00,true,false,111.4400,false,STATE
+263.1,19.30,4,5000,10.00,true,false,111.4400,false,STATE
+263.2,19.20,4,5000,10.00,true,false,111.4400,false,STATE
+263.3,19.10,4,5000,10.00,true,false,111.4400,false,STATE
+263.4,19.00,4,5000,10.00,true,false,111.4400,false,STATE
+263.5,18.90,4,5000,10.00,true,false,111.4400,false,STATE
+263.6,18.80,4,5000,10.00,true,false,111.4400,false,STATE
+263.7,18.70,4,5000,10.00,true,false,111.4400,false,STATE
+263.8,18.60,4,5000,10.00,true,false,111.4400,false,STATE
+263.9,18.50,4,5000,10.00,true,false,111.4400,false,STATE
+264.0,18.40,4,5000,10.00,true,false,111.4400,false,STATE
+264.1,18.30,4,5000,10.00,true,false,111.4400,false,STATE
+264.2,18.20,4,5000,10.00,true,false,111.4400,false,STATE
+264.3,18.10,4,5000,10.00,true,false,111.4400,false,STATE
+264.4,18.00,4,5000,10.00,true,false,111.4400,false,STATE
+264.5,17.90,4,5000,10.00,true,false,111.4400,false,STATE
+264.6,17.80,4,5000,10.00,true,false,111.4400,false,STATE
+264.7,17.70,4,5000,10.00,true,false,111.4400,false,STATE
+264.8,17.60,4,5000,10.00,true,false,111.4400,false,STATE
+264.9,17.50,4,5000,10.00,true,false,111.4400,false,STATE
+265.0,17.40,4,5000,10.00,true,false,111.4400,false,STATE
+265.1,17.30,4,5000,10.00,true,false,111.4400,false,STATE
+265.2,17.20,4,5000,10.00,true,false,111.4400,false,STATE
+265.3,17.10,4,5000,10.00,true,false,111.4400,false,STATE
+265.4,17.00,4,5000,10.00,true,false,111.4400,false,STATE
+265.5,16.90,4,5000,10.00,true,false,111.4400,false,STATE
+265.6,16.80,4,5000,10.00,true,false,111.4400,false,STATE
+265.7,16.70,4,5000,10.00,true,false,111.4400,false,STATE
+265.8,16.60,4,5000,10.00,true,false,111.4400,false,STATE
+265.9,16.50,4,5000,10.00,true,false,111.4400,false,STATE
+266.0,16.40,4,5000,10.00,true,false,111.4400,false,STATE
+266.1,16.30,4,5000,10.00,true,false,111.4400,false,STATE
+266.2,16.20,4,5000,10.00,true,false,111.4400,false,STATE
+266.3,16.10,4,5000,10.00,true,false,111.4400,false,STATE
+266.4,16.00,4,5000,10.00,true,false,111.4400,false,STATE
+266.5,15.90,4,5000,10.00,true,false,111.4400,false,STATE
+266.6,15.80,4,5000,10.00,true,false,111.4400,false,STATE
+266.7,15.70,4,5000,10.00,true,false,111.4400,false,STATE
+266.8,15.60,4,5000,10.00,true,false,111.4400,false,STATE
+266.9,15.50,4,5000,10.00,true,false,111.4400,false,STATE
+267.0,15.40,4,5000,10.00,true,false,111.4400,false,STATE
+267.1,15.30,4,5000,10.00,true,false,111.4400,false,STATE
+267.2,15.20,4,5000,10.00,true,false,111.4400,false,STATE
+267.3,15.10,4,5000,10.00,true,false,111.4400,false,STATE
+267.4,15.00,4,5000,10.00,true,false,111.4400,false,STATE
+267.5,14.90,4,5000,10.00,true,false,111.4400,false,STATE
+267.6,14.80,4,5000,10.00,true,false,111.4400,false,STATE
+267.7,14.70,4,5000,10.00,true,false,111.4400,false,STATE
+267.8,14.60,4,5000,10.00,true,false,111.4400,false,STATE
+267.9,14.50,4,5000,10.00,true,false,111.4400,false,STATE
+268.0,14.40,4,5000,10.00,true,false,111.4400,false,STATE
+268.1,14.30,4,5000,10.00,true,false,111.4400,false,STATE
+268.2,14.20,4,5000,10.00,true,false,111.4400,false,STATE
+268.3,14.10,4,5000,10.00,true,false,111.4400,false,STATE
+268.4,14.00,4,5000,10.00,true,false,111.4400,false,STATE
+268.5,13.90,4,5000,10.00,true,false,111.4400,false,STATE
+268.6,13.80,4,5000,10.00,true,false,111.4400,false,STATE
+268.7,13.70,4,5000,10.00,true,false,111.4400,false,STATE
+268.8,13.60,4,5000,10.00,true,false,111.4400,false,STATE
+268.9,13.50,4,5000,10.00,true,false,111.4400,false,STATE
+269.0,13.40,4,5000,10.00,true,false,111.4400,false,STATE
+269.1,13.30,4,5000,10.00,true,false,111.4400,false,STATE
+269.2,13.20,4,5000,10.00,true,false,111.4400,false,STATE
+269.3,13.10,4,5000,10.00,true,false,111.4400,false,STATE
+269.4,13.00,4,5000,10.00,true,false,111.4400,false,STATE
+269.5,12.90,4,5000,10.00,true,false,111.4400,false,STATE
+269.6,12.80,4,5000,10.00,true,false,111.4400,false,STATE
+269.7,12.70,4,5000,10.00,true,false,111.4400,false,STATE
+269.8,12.60,4,5000,10.00,true,false,111.4400,false,STATE
+269.9,12.50,4,5000,10.00,true,false,111.4400,false,STATE
+270.0,12.40,4,5000,10.00,true,false,111.4400,false,STATE
+270.1,12.30,4,5000,10.00,true,false,111.4400,false,STATE
+270.2,12.20,4,5000,10.00,true,false,111.4400,false,STATE
+270.3,12.10,4,5000,10.00,true,false,111.4400,false,STATE
+270.4,12.00,4,5000,10.00,true,false,111.4400,false,STATE
+270.5,11.90,4,5000,10.00,true,false,111.4400,false,STATE
+270.6,11.80,4,5000,10.00,true,false,111.4400,false,STATE
+270.7,11.70,4,5000,10.00,true,false,111.4400,false,STATE
+270.8,11.60,4,5000,10.00,true,false,111.4400,false,STATE
+270.9,11.50,4,5000,10.00,true,false,111.4400,false,STATE
+271.0,11.40,4,5000,10.00,true,false,111.4400,false,STATE
+271.1,11.30,4,5000,10.00,true,false,111.4400,false,STATE
+271.2,11.20,4,5000,10.00,true,false,111.4400,false,STATE
+271.3,11.10,4,5000,10.00,true,false,111.4400,false,STATE
+271.4,11.00,4,5000,10.00,true,false,111.4400,false,STATE
+271.5,10.90,4,5000,10.00,true,false,111.4400,false,STATE
+271.6,10.80,4,5000,10.00,true,false,111.4400,false,STATE
+271.7,10.70,4,5000,10.00,true,false,111.4400,false,STATE
+271.8,10.60,4,5000,10.00,true,false,111.4400,false,STATE
+271.9,10.50,4,5000,10.00,true,false,111.4400,false,STATE
+272.0,10.40,4,5000,10.00,true,false,111.4400,false,STATE
+272.1,10.30,4,5000,10.00,true,false,111.4400,false,STATE
+272.2,10.20,4,5000,10.00,true,false,111.4400,false,STATE
+272.3,10.10,4,5000,10.00,true,false,111.4400,false,STATE
+272.3,10.00,4,5000,10.00,true,false,111.4400,true,REFILL_TRIGGERED (Need 6 chunks)
+272.3,10.00,4,5000,10.00,true,true,111.4400,true,CHUNK_REQUEST @ Q4 (Chunk 69, 6 remain)
+274.3,12.00,4,5000,10.00,true,true,113.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+274.3,12.00,4,5000,10.00,true,true,113.9400,true,CHUNK_REQUEST @ Q4 (Chunk 70, 5 remain)
+276.3,14.00,4,5000,10.00,true,true,116.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+276.3,14.00,4,5000,10.00,true,true,116.4400,true,CHUNK_REQUEST @ Q4 (Chunk 71, 4 remain)
+278.3,16.00,4,5000,10.00,true,true,118.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+278.3,16.00,4,5000,10.00,true,true,118.9400,true,CHUNK_REQUEST @ Q4 (Chunk 72, 3 remain)
+280.3,18.00,4,5000,10.00,true,true,121.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+280.3,18.00,4,5000,10.00,true,true,121.4400,true,CHUNK_REQUEST @ Q4 (Chunk 73, 2 remain)
+282.3,20.00,4,5000,10.00,true,true,123.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+282.3,20.00,4,5000,10.00,true,true,123.9400,true,CHUNK_REQUEST @ Q4 (Chunk 74, 1 remain)
+284.3,22.00,4,5000,10.00,true,true,126.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+284.3,22.00,4,5000,10.00,true,false,126.4400,false,REFILL_COMPLETE (IDLE)
+284.4,22.00,4,5000,10.00,true,false,126.4400,false,STATE
+284.5,21.90,4,5000,10.00,true,false,126.4400,false,STATE
+284.6,21.80,4,5000,10.00,true,false,126.4400,false,STATE
+284.7,21.70,4,5000,10.00,true,false,126.4400,false,STATE
+284.8,21.60,4,5000,10.00,true,false,126.4400,false,STATE
+284.9,21.50,4,5000,10.00,true,false,126.4400,false,STATE
+285.0,21.40,4,5000,10.00,true,false,126.4400,false,STATE
+285.1,21.30,4,5000,10.00,true,false,126.4400,false,STATE
+285.2,21.20,4,5000,10.00,true,false,126.4400,false,STATE
+285.3,21.10,4,5000,10.00,true,false,126.4400,false,STATE
+285.4,21.00,4,5000,10.00,true,false,126.4400,false,STATE
+285.5,20.90,4,5000,10.00,true,false,126.4400,false,STATE
+285.6,20.80,4,5000,10.00,true,false,126.4400,false,STATE
+285.7,20.70,4,5000,10.00,true,false,126.4400,false,STATE
+285.8,20.60,4,5000,10.00,true,false,126.4400,false,STATE
+285.9,20.50,4,5000,10.00,true,false,126.4400,false,STATE
+286.0,20.40,4,5000,10.00,true,false,126.4400,false,STATE
+286.1,20.30,4,5000,10.00,true,false,126.4400,false,STATE
+286.2,20.20,4,5000,10.00,true,false,126.4400,false,STATE
+286.3,20.10,4,5000,10.00,true,false,126.4400,false,STATE
+286.4,20.00,4,5000,10.00,true,false,126.4400,false,STATE
+286.5,19.90,4,5000,10.00,true,false,126.4400,false,STATE
+286.6,19.80,4,5000,10.00,true,false,126.4400,false,STATE
+286.7,19.70,4,5000,10.00,true,false,126.4400,false,STATE
+286.8,19.60,4,5000,10.00,true,false,126.4400,false,STATE
+286.9,19.50,4,5000,10.00,true,false,126.4400,false,STATE
+287.0,19.40,4,5000,10.00,true,false,126.4400,false,STATE
+287.1,19.30,4,5000,10.00,true,false,126.4400,false,STATE
+287.2,19.20,4,5000,10.00,true,false,126.4400,false,STATE
+287.3,19.10,4,5000,10.00,true,false,126.4400,false,STATE
+287.4,19.00,4,5000,10.00,true,false,126.4400,false,STATE
+287.5,18.90,4,5000,10.00,true,false,126.4400,false,STATE
+287.6,18.80,4,5000,10.00,true,false,126.4400,false,STATE
+287.7,18.70,4,5000,10.00,true,false,126.4400,false,STATE
+287.8,18.60,4,5000,10.00,true,false,126.4400,false,STATE
+287.9,18.50,4,5000,10.00,true,false,126.4400,false,STATE
+288.0,18.40,4,5000,10.00,true,false,126.4400,false,STATE
+288.1,18.30,4,5000,10.00,true,false,126.4400,false,STATE
+288.2,18.20,4,5000,10.00,true,false,126.4400,false,STATE
+288.3,18.10,4,5000,10.00,true,false,126.4400,false,STATE
+288.4,18.00,4,5000,10.00,true,false,126.4400,false,STATE
+288.5,17.90,4,5000,10.00,true,false,126.4400,false,STATE
+288.6,17.80,4,5000,10.00,true,false,126.4400,false,STATE
+288.7,17.70,4,5000,10.00,true,false,126.4400,false,STATE
+288.8,17.60,4,5000,10.00,true,false,126.4400,false,STATE
+288.9,17.50,4,5000,10.00,true,false,126.4400,false,STATE
+289.0,17.40,4,5000,10.00,true,false,126.4400,false,STATE
+289.1,17.30,4,5000,10.00,true,false,126.4400,false,STATE
+289.2,17.20,4,5000,10.00,true,false,126.4400,false,STATE
+289.3,17.10,4,5000,10.00,true,false,126.4400,false,STATE
+289.4,17.00,4,5000,10.00,true,false,126.4400,false,STATE
+289.5,16.90,4,5000,10.00,true,false,126.4400,false,STATE
+289.6,16.80,4,5000,10.00,true,false,126.4400,false,STATE
+289.7,16.70,4,5000,10.00,true,false,126.4400,false,STATE
+289.8,16.60,4,5000,10.00,true,false,126.4400,false,STATE
+289.9,16.50,4,5000,10.00,true,false,126.4400,false,STATE
+290.0,16.40,4,5000,10.00,true,false,126.4400,false,STATE
+290.1,16.30,4,5000,10.00,true,false,126.4400,false,STATE
+290.2,16.20,4,5000,10.00,true,false,126.4400,false,STATE
+290.3,16.10,4,5000,10.00,true,false,126.4400,false,STATE
+290.4,16.00,4,5000,10.00,true,false,126.4400,false,STATE
+290.5,15.90,4,5000,10.00,true,false,126.4400,false,STATE
+290.6,15.80,4,5000,10.00,true,false,126.4400,false,STATE
+290.7,15.70,4,5000,10.00,true,false,126.4400,false,STATE
+290.8,15.60,4,5000,10.00,true,false,126.4400,false,STATE
+290.9,15.50,4,5000,10.00,true,false,126.4400,false,STATE
+291.0,15.40,4,5000,10.00,true,false,126.4400,false,STATE
+291.1,15.30,4,5000,10.00,true,false,126.4400,false,STATE
+291.2,15.20,4,5000,10.00,true,false,126.4400,false,STATE
+291.3,15.10,4,5000,10.00,true,false,126.4400,false,STATE
+291.4,15.00,4,5000,10.00,true,false,126.4400,false,STATE
+291.5,14.90,4,5000,10.00,true,false,126.4400,false,STATE
+291.6,14.80,4,5000,10.00,true,false,126.4400,false,STATE
+291.7,14.70,4,5000,10.00,true,false,126.4400,false,STATE
+291.8,14.60,4,5000,10.00,true,false,126.4400,false,STATE
+291.9,14.50,4,5000,10.00,true,false,126.4400,false,STATE
+292.0,14.40,4,5000,10.00,true,false,126.4400,false,STATE
+292.1,14.30,4,5000,10.00,true,false,126.4400,false,STATE
+292.2,14.20,4,5000,10.00,true,false,126.4400,false,STATE
+292.3,14.10,4,5000,10.00,true,false,126.4400,false,STATE
+292.4,14.00,4,5000,10.00,true,false,126.4400,false,STATE
+292.5,13.90,4,5000,10.00,true,false,126.4400,false,STATE
+292.6,13.80,4,5000,10.00,true,false,126.4400,false,STATE
+292.7,13.70,4,5000,10.00,true,false,126.4400,false,STATE
+292.8,13.60,4,5000,10.00,true,false,126.4400,false,STATE
+292.9,13.50,4,5000,10.00,true,false,126.4400,false,STATE
+293.0,13.40,4,5000,10.00,true,false,126.4400,false,STATE
+293.1,13.30,4,5000,10.00,true,false,126.4400,false,STATE
+293.2,13.20,4,5000,10.00,true,false,126.4400,false,STATE
+293.3,13.10,4,5000,10.00,true,false,126.4400,false,STATE
+293.4,13.00,4,5000,10.00,true,false,126.4400,false,STATE
+293.5,12.90,4,5000,10.00,true,false,126.4400,false,STATE
+293.6,12.80,4,5000,10.00,true,false,126.4400,false,STATE
+293.7,12.70,4,5000,10.00,true,false,126.4400,false,STATE
+293.8,12.60,4,5000,10.00,true,false,126.4400,false,STATE
+293.9,12.50,4,5000,10.00,true,false,126.4400,false,STATE
+294.0,12.40,4,5000,10.00,true,false,126.4400,false,STATE
+294.1,12.30,4,5000,10.00,true,false,126.4400,false,STATE
+294.2,12.20,4,5000,10.00,true,false,126.4400,false,STATE
+294.3,12.10,4,5000,10.00,true,false,126.4400,false,STATE
+294.4,12.00,4,5000,10.00,true,false,126.4400,false,STATE
+294.5,11.90,4,5000,10.00,true,false,126.4400,false,STATE
+294.6,11.80,4,5000,10.00,true,false,126.4400,false,STATE
+294.7,11.70,4,5000,10.00,true,false,126.4400,false,STATE
+294.8,11.60,4,5000,10.00,true,false,126.4400,false,STATE
+294.9,11.50,4,5000,10.00,true,false,126.4400,false,STATE
+295.0,11.40,4,5000,10.00,true,false,126.4400,false,STATE
+295.1,11.30,4,5000,10.00,true,false,126.4400,false,STATE
+295.2,11.20,4,5000,10.00,true,false,126.4400,false,STATE
+295.3,11.10,4,5000,10.00,true,false,126.4400,false,STATE
+295.4,11.00,4,5000,10.00,true,false,126.4400,false,STATE
+295.5,10.90,4,5000,10.00,true,false,126.4400,false,STATE
+295.6,10.80,4,5000,10.00,true,false,126.4400,false,STATE
+295.7,10.70,4,5000,10.00,true,false,126.4400,false,STATE
+295.8,10.60,4,5000,10.00,true,false,126.4400,false,STATE
+295.9,10.50,4,5000,10.00,true,false,126.4400,false,STATE
+296.0,10.40,4,5000,10.00,true,false,126.4400,false,STATE
+296.1,10.30,4,5000,10.00,true,false,126.4400,false,STATE
+296.2,10.20,4,5000,10.00,true,false,126.4400,false,STATE
+296.3,10.10,4,5000,10.00,true,false,126.4400,false,STATE
+296.3,10.00,4,5000,10.00,true,false,126.4400,true,REFILL_TRIGGERED (Need 6 chunks)
+296.3,10.00,4,5000,10.00,true,true,126.4400,true,CHUNK_REQUEST @ Q4 (Chunk 75, 6 remain)
+298.3,12.00,4,5000,10.00,true,true,128.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+298.3,12.00,4,5000,10.00,true,true,128.9400,true,CHUNK_REQUEST @ Q4 (Chunk 76, 5 remain)
+300.3,14.00,4,5000,10.00,true,true,131.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+300.3,14.00,4,5000,10.00,true,true,131.4400,true,CHUNK_REQUEST @ Q4 (Chunk 77, 4 remain)
+302.3,16.00,4,5000,10.00,true,true,133.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+302.3,16.00,4,5000,10.00,true,true,133.9400,true,CHUNK_REQUEST @ Q4 (Chunk 78, 3 remain)
+304.3,18.00,4,5000,10.00,true,true,136.4400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+304.3,18.00,4,5000,10.00,true,true,136.4400,true,CHUNK_REQUEST @ Q4 (Chunk 79, 2 remain)
+306.3,20.00,4,5000,10.00,true,true,138.9400,true,CHUNK_COMPLETE @ Q4. Measured Tput: 10.00 Mbps
+306.3,20.00,4,5000,10.00,true,true,138.9400,true,CHUNK_REQUEST @ Q4 (Chunk 80, 1 remain)
+306.5,19.90,4,5000,10.00,true,true,139.0650,true,END
